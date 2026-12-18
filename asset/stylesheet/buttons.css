@@ -1,0 +1,57 @@
+/* navbar buttons */
+.back-home {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 14px;
+  width: 114px;
+  font-size: 13px;
+  padding: 8px;
+  background-color: #DCD7C914;
+  border-radius: 20px;
+  border: 1px solid #DCD7C9;
+}
+
+.back-home>button {
+  background: none;
+  border: none;
+  color: #DCD7C9;
+  padding-left: 12px;
+  text-align: end;
+}
+
+.back-home>button>a {
+  color: #DCD7C9;
+  text-decoration: none;
+}
+
+
+/* Form login & register */
+.aside>div>form>button {
+  background: none;
+  background-color: #A27B5C;
+  border: none;
+  height: 45px;
+  border-radius: 23px;
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 20px;
+  font-family: "Space Grotesk", sans-serif;
+  color: #20282A;
+}
+
+/* hero homepage */
+.hero>div>a{
+  color: #20282A;
+  display: inline-flex;
+  padding: 15px 25px;
+  background-color: #A27B5C;
+  border-radius: 50px;
+}
+.hero>div>span>a{
+  color: #20282A;
+  display: inline-flex;
+  padding: 15px 25px;
+  background-color: #C9C2B3;
+  border-radius: 50px;
+}

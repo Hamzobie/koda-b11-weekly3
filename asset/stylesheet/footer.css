@@ -1,0 +1,36 @@
+footer{
+    margin-top: 72px;
+    background-color: #20282A;
+    font-family: "Space Grotesk", sans-serif;
+    padding: 45px 42.5px 0px 42.5px;
+    color: #C1C4BC;
+}
+footer>p{
+    margin: 0;
+    padding: 0px 0px 24px 0px;
+}
+footer>div{
+    display: flex;
+    flex-direction: row;
+    gap: 30%;
+}
+.foot-menu{
+    display: grid;
+    grid-template-columns: 260px 260px;
+    gap: 28px;
+}
+.foot-menu>div{
+    display: flex;
+    flex-direction: column;
+}
+.foot-menu>div>p{
+    margin: 0px 0px 10px 0px;
+}
+.foot-menu>div>p>span{
+    font-weight: 700;
+}
+form>p{
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+}
