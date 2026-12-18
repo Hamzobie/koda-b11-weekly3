@@ -1,0 +1,313 @@
+body{
+    margin: 0;
+    background-color: #2C3639;
+}
+nav{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 72px;
+    background-color: #2C3639F7;
+    border-bottom: 1px solid #DCD7C929;
+}
+nav>div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 70%;
+}
+.back-home{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 14px;
+    width: 114px;
+    font-size: 13px;
+    padding: 8px;
+    background-color: #DCD7C914 ;
+    border-radius: 20px;
+    border: 1px solid #DCD7C9;
+}
+.back-home>button{
+    background: none;
+    border: none;
+    color: #DCD7C9;
+    padding-left: 12px;
+    text-align: end;
+}
+.icon{
+    width: 30px;
+    padding: 8px;
+    border-radius: 12px;
+    background-color: #A27B5C;
+}
+.nav-icon{
+    width: 138px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+.nav-icon>p{
+    font-family: "Baloo 2", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #DCD7C9;
+}
+.nav-icon>p>span{
+    color: #e1c2a8;
+}
+main{
+    margin: 2% 6%;
+}
+.section{
+    background-color: #3F4E4F;
+    padding: 42px 0px 42px 42px;
+    border-radius: 30px 0px 0px 30px ;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.welcome{
+    display: grid;
+    grid-template-columns: 13px 104px;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    font-size: 13px;
+    padding: 6px;
+    background-color: #A27B5C2E;
+    border: 1px solid #A27B5C2E;
+    border-radius: 20px;
+}
+.welcome>p{
+    margin: 0;
+    color: #D9C8B5;
+    opacity: 1;
+    font-family: "Space Grotesk", sans-serif;
+}
+.welcome>img{
+    width: 13px;
+    color: #D9C8B5;
+}
+.greet>h1{
+    font-family: "Baloo 2", sans-serif;
+    color: #DCD7C9;
+    margin: 0;
+    font-size: 38px;
+}
+.greet>p{
+    color: #DCD7C9;
+    font-family: "Space Grotesk", sans-serif;
+    margin: 0;
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    margin: 20px 0px;
+}
+.card>.left{
+    width: 254px;
+    background-color: #DCD7C9;
+    padding: 20px;
+    border-radius: 18px 0px 0px 18px;
+}
+.card>.left>p{
+    font-family: "Space Grotesk", sans-serif;
+    margin: 0;
+    font-size: 12px;
+    font-weight: 700;
+    color:#6F523A ;
+}
+.card>.left>div>p{
+    font-family: "Space Grotesk", sans-serif;
+    margin: 0;
+    color: #4E5B5B;
+    font-size: 12px;
+}
+.card>.left>div{
+    display: grid;
+    grid-template-columns: 12px 150px;
+    align-items: center;
+    gap: 4px;
+}
+.card>.left>h2{
+    margin: 0;
+    font-family: "Baloo 2", sans-serif;
+    font-size: 30px;
+}
+.card>.right{
+    display: grid;
+    grid-template-rows: 34px 12px 14px;
+    width: 104px;
+    align-content: center ;
+    justify-items: center;
+    gap: 5px;
+    padding: 20px 35px;
+    background-color: #D9C8B5;
+    border-radius: 0px 18px 18px 0px;
+}
+.card>.right>img{
+    width: 18px;
+    padding: 8px;
+    background-color: #2C3639;
+    border-radius: 17px;
+}
+.card>.right>p{
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 10px;
+    color: #4E5B5B;
+    margin: 0;
+
+}
+.card>.right>p>span{
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px;
+    color: #2C3639;
+    margin: 0;
+    font-weight: 700;
+}
+.list>div{
+    display: grid;
+    grid-template-columns: 30px 240px ;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.list>div>p{
+    margin: 0;
+    font-size: 14px;
+    font-family: "Space Grotesk", sans-serif;
+    color: #C1C4BC;
+}
+.list>div>img{
+    padding: 8px;
+    border: 1px solid #DCD7C929;
+    border-radius: 8px;
+}
+.aside{
+    width: 54%;
+    padding: 42px;
+    background-color: #D9C8B5;
+    font-family: "Space Grotesk", sans-serif;
+    border-radius: 0px 30px 30px 0px;
+
+}
+.aside>div>form{
+    display: flex;
+    flex-direction: column;
+}
+.aside>div>p{
+    margin: 0;
+    color: #4E5B5B;
+    font-size: 14px;
+}
+.aside>div>h1{
+    margin: 0;
+    color: #2C3639;
+    font-family: "Baloo 2", sans-serif;
+    font-size: 33px;
+}
+.aside>div>p>span{
+    color: #6F523A;
+    font-size: 11px;
+    font-weight: 700;
+}
+.aside>div>form>label{
+    font-size: 13px;
+    font-weight: 600;
+    font-family: "Space Grotesk", sans-serif;
+    color: #2C3639;
+    margin-top: 20px;
+}
+.aside>div>form>input{
+    font-family: "Space Grotesk", sans-serif;
+    height: 45px;
+    border: 1px solid #2C363938;
+    border-radius: 10px;
+    margin-top: 6px;
+    background-color: #E9E5DC;
+}
+.aside>div>form>button{
+    background: none;
+    background-color: #A27B5C;
+    border: none;
+    height: 45px;
+    border-radius: 23px;
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+.create-acc{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.create-acc>p>a{
+    color: #6F523A;
+    font-weight: 700;
+}
+main{
+    display: flex;
+    flex-direction: row;
+}
+footer{
+    margin-top: 72px;
+    background-color: #20282A;
+    font-family: "Space Grotesk", sans-serif;
+    padding: 45px 42.5px 0px 42.5px;
+    color: #C1C4BC;
+}
+footer>p{
+    margin: 0;
+}
+.foot-icon>img{
+    width: 28px;
+    padding: 5px;
+    background-color: #A27B5C;
+    border-radius: 10px;
+}
+footer>div{
+    display: flex;
+    flex-direction: row;
+    gap: 30%;
+}
+.foot-icon{
+    display: grid;
+    grid-template-columns: 38px 82px;
+    gap: 10px;
+}
+.foot-icon>p{
+    font-family: "Baloo 2", sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+    color: #DCD7C9;
+    margin: 0;
+}
+.foot-icon>p>span{
+    color: #e1c2a8;
+}
+.foot-menu{
+    display: grid;
+    grid-template-columns: 260px 260px;
+    gap: 28px;
+}
+.foot-menu>div{
+    display: flex;
+    flex-direction: column;
+}
+.foot-menu>div>p{
+    margin: 0px 0px 10px 0px;
+}
+.foot-menu>div>p>span{
+    font-weight: 700;
+}
+form>p{
+    font-size: 12px;
+    font-weight: 400;
+    margin: 0;
+}
