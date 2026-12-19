@@ -5,6 +5,7 @@
 @import url(asset/stylesheet/navbar.css);
 @import url(asset/stylesheet/homepage.css);
 @import url(asset/stylesheet/card.css);
+@import url(asset/stylesheet/browse.css);
 body{
   margin: 0;
   background-color: #2C3639;
@@ -12,6 +13,7 @@ body{
 
 a{
   text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
 }
 h1,h2,h3{
   font-family: "Baloo 2", sans-serif;

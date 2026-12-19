@@ -106,7 +106,7 @@ main>.lr{
     border-radius: 0px 30px 30px 0px;
 
 }
-.aside>div>form{
+div>form{
     display: flex;
     flex-direction: column;
 }
@@ -126,14 +126,14 @@ main>.lr{
     font-size: 11px;
     font-weight: 700;
 }
-.aside>div>form>label{
+div>form>label{
     font-size: 13px;
     font-weight: 600;
     font-family: "Space Grotesk", sans-serif;
     color: #2C3639;
     margin-top: 20px;
 }
-.aside>div>form>input{
+div>form>input{
     font-family: "Space Grotesk", sans-serif;
     height: 45px;
     color: #6F7B79;
