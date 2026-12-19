@@ -4,7 +4,7 @@
 @import url(asset/stylesheet/log-reg-main.css);
 @import url(asset/stylesheet/navbar.css);
 @import url(asset/stylesheet/hero.css);
-
+@import url(asset/stylesheet/card.css);
 body{
   margin: 0;
   background-color: #2C3639;

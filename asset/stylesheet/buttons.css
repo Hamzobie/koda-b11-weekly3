@@ -47,6 +47,8 @@
   padding: 15px 25px;
   background-color: #A27B5C;
   border-radius: 50px;
+  margin: 28px 0px;
+  font-weight: 600;
 }
 .hero>div>span>a{
   color: #20282A;
@@ -54,4 +56,5 @@
   padding: 15px 25px;
   background-color: #C9C2B3;
   border-radius: 50px;
+  font-weight: 600;
 }
