@@ -58,3 +58,20 @@
   border-radius: 50px;
   font-weight: 600;
 }
+.more{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.more>a{
+  font-size: 13px;
+  color: #DCD7C9;
+  padding: 8px 10px;
+  background-color: #DCD7C914;
+  border-radius: 30px ;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-family: "Space Grotesk", sans-serif;
+}

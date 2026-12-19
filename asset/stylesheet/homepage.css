@@ -1,0 +1,160 @@
+/* hero */
+.hero-section{
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+.hero{
+  font-family: "Space Grotesk", sans-serif;
+  color: #C1C4BC;
+  width: 70%;
+}
+.hero>div>h1{
+  font-family: "Baloo 2", sans-serif;
+  font-size: 70px;
+  font-weight: 800;
+  margin: 0;
+  color: #DCD7C9;
+}
+.hero>div>h1>span{
+  color: #A27B5C;
+}
+.hero>div>p{
+  margin: 0;
+  font-size: 18px;
+}
+.hero>.welcome>p{
+  font-size: 13px;
+}
+.hero-card{
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  gap: 12px;
+}
+.hero-card>div{
+  padding: 11px 16px;
+  border: 1px solid #DCD7C929;
+  border-radius: 14px;
+  width: max-content;
+}
+.hero-card>div>h2{
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0px;
+}
+.hero-card>div>p{
+  margin: 0%;
+  font-size: 12px;
+}
+
+/* guide */
+.guide{
+  margin-top: 70px;
+  color: #DCD7C9;
+}
+
+/* Movies */
+.movies{
+  color: #C1C4BC;
+}
+.movie-card{
+  position: relative;
+  width: 275px;
+  background-color: #DCD7C9;
+  border-radius: 20px;
+  color: #2C3639;
+  margin-top: 10px;
+}
+.movie-card>img{
+  width: 100%;
+  border-radius: 20px 20px 0 0;
+}
+.category{
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+}
+.category>div{
+  display: flex;
+  flex-direction: row;
+  font-size: 12px;
+  padding: 4px 11px;
+  background-color: #C9C2B3;
+  border-radius: 30px;
+  color: #2C3639;
+}
+.category>div>img{
+  width: 10px;
+}
+.movie-card>.pg{
+  font-size: 11px;
+  padding: 4px 10px;
+  color: #2C3639;
+  background-color: #DCD7C9;
+  border-radius: 20px;
+  font-weight: 600;
+  position:absolute;
+  top: 10px;
+  right: 10px;
+}
+.movie-card>.next{
+  font-size: 11px;
+  background-color: #20282AD1;
+  color: #DCD7C9;
+  padding: 6px 10px;
+  border-radius: 30px;
+  position: absolute;
+  top: 370px;
+  left: 20px;
+}
+.movie-card>.next>span{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
+div.duration{
+  display: flex;
+  flex-direction: row;
+  margin: 8px 0;
+}
+div.duration>p{
+  font-size: 12px;
+}
+.movie-card>div{
+  margin: 16px;
+}
+.movie-card>div>p{
+  font-size: 14px;
+}
+.to-buy{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 8px 0 16px 0;
+  border-top: 1px dashed #2C363929;
+  align-items: center;
+}
+.to-buy>div>p{
+  font-size: 11px;
+  font-weight: 600;
+  color: #4E5B5B;
+}
+.to-buy>div>h3{
+  font-size: 17px;
+}
+.to-buy>div>a{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8px;
+  background-color: #A27B5C;
+  color: #2C3639;
+  border-radius: 30px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+}
+.recomend{
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+}

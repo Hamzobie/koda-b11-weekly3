@@ -3,7 +3,7 @@
 @import url(asset/stylesheet/icon.css);
 @import url(asset/stylesheet/log-reg-main.css);
 @import url(asset/stylesheet/navbar.css);
-@import url(asset/stylesheet/hero.css);
+@import url(asset/stylesheet/homepage.css);
 @import url(asset/stylesheet/card.css);
 body{
   margin: 0;
@@ -12,6 +12,14 @@ body{
 
 a{
   text-decoration: none;
+}
+h1,h2,h3{
+  font-family: "Baloo 2", sans-serif;
+  margin: 0;
+}
+p{
+  font-family: "Space Grotesk", sans-serif;
+  margin: 0;
 }
 
 /* font

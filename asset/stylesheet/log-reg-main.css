@@ -1,5 +1,7 @@
 main{
     margin: 2% 6%;
+}
+main>.lr{
     display: flex;
     flex-direction: row;
 }
