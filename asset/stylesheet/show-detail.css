@@ -1,0 +1,128 @@
+.mov-detail{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 55%;
+  background-color:#20282AD6;
+  border-radius: 28px;
+  padding: 36px;
+  border: 1px solid #DCD7C929;
+  gap: 36px;
+  color: #DCD7C9;
+}
+.mov-detail>h2{
+  font-size: 58px;
+}
+.mov-detail>img{
+  width: 22%;
+  border-radius: 10px;
+}
+.desc-det>a{
+  font-size: 13px;
+  color: #D9C8B5;
+  font-weight: 600;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.desc-det>div{
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: row;
+}
+.cat-movie>p, .det-show>p{
+  color: #DCD7C9;
+  background-color: #DCD7C91F;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #DCD7C933;
+  font-weight: 600;
+}
+.det-show>p{
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.desc-det>p{
+  margin: 18px 0;
+}
+.showtime-ttl>h2{
+  color: #DCD7C9;
+  font-size: 38px;
+}
+.showtime-ttl>div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  color: #DCD7C9;
+  margin-bottom: 18px;
+}
+.show-scdl{
+  background-color: #DCD7C9;
+  width: 100%;
+  border-radius: 20px;
+  padding: 22px;
+  margin-bottom: 30px;
+}
+.day-scdl{
+  padding: 10px 15px;
+  background-color: #2C3639;
+  color: #DCD7C9;
+  border-radius: 12px;
+  width: fit-content;
+  font-size: 11px;
+}
+.day-scdl>p.day{
+  font-size: 13px;
+}
+.det-scdl{
+  display: flex;
+  flex-direction: row;
+  padding: 15px 16px;
+  gap: 20px;
+  width: fit-content;
+  background-color: #E9E5DC;
+  border: 1px solid #2C363929;
+  border-radius: 14px;
+  margin: 18px 0; 
+}
+.det-scdl>div>h3{
+  font-size: 23px;
+}
+.det-scdl>div>p{
+  color: #4E5B5B;
+  font-size: 12px;
+}
+.det-scdl>div>.price{
+  color: #2C3639;
+  font-weight: 600;
+}
+.det-scdl>div>.price>span{
+  background-color: #D2DBD2;
+  border-radius: 20px;
+  padding: 2px 4px;
+  color: #3D5646;
+}
+.show-scdl>p{
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  width: fit-content;
+  align-items: center;
+  color: #4E5B5B;
+  font-size: 12px;
+  gap: 4px;
+}
+.show-scdl>hr{
+  border: 1px dashed #2C363938;
+}
+.showtime-ttl>p{
+  color: #C1C4BC;
+  font-size: 15px;
+}

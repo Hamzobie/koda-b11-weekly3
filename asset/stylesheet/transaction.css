@@ -1,4 +1,4 @@
-main>div{
+main>.transaction{
   display: flex;
   flex-direction: row;
   gap: 20px;
@@ -51,34 +51,10 @@ div.det-mov>img{
   font-size: 13px;
   font-weight: 500;
 }
-.det-mov>a{
-  padding: 8px 14px;
-  border-radius: 30px;
-  border: 1px solid #2C36393D;
-  color: #2C3639;
-  height: fit-content;
-  font-weight: 600;
-  font-size: 13px;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 4px;
-  margin-left: 35%;
-}
 .seat-desc{
   display: flex;
   flex-direction: row;
   gap: 7px;
-}
-.seat-desc>button{
-  width: 17px;
-  height: 17px;
-  background: none;
-  border: none;
-  background-color: #3F4E4F;
-  border-radius: 5px 5px 3px 3px;
-  margin-left: 7px;
-  border: 1px solid #DCD7C959;
 }
 .seat-desc>img{
   width: 14px;
@@ -168,38 +144,44 @@ div>div>.promo-code{
   gap: 4px;
   margin-left: 4px;
 }
-.code-in{
-  margin: 10px 8px 30px 0;
+.sltd-seat{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 4px;
 }
-.code-in>input{
-  border: 1px solid #2C363938;
-  border-radius: 30px;
-  height: 32px;
-  width: 80%;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 14px;
-  margin-right: 8px;
-}
-.code-in>button{
-  background: none;
-  background-color: #A27B5C;
-  border: none;
-  border-radius: 20px;
-  height: 32px;
-  width: 20%;
+div>.sltd-seat>p{
+  padding: 5px 10px;
+  font-size: 12px;
   font-weight: 600;
-  font-size: 13px;
-  font-family: "Space Grotesk", sans-serif;
+  color: #DCD7C9;
+  background-color: #2C3639;
+  border-radius: 20px ;
+  margin: 8px 0;
 }
-.price-count>button{
-  height: 50px;
-  width: 100%;
-  background: none;
-  border: none;
-  background-color: #A27B5C;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 16px;
-  font-weight: 700;
-  border-radius: 100px;
-  margin-top: 16px;
+div>div>.disc-apply{
+  color: #3D5646;
 }
+.price-count>.disc-b{
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  padding: 9px 14px;
+  background-color: #D2DBD2;
+  border-left:3px solid #3D5646;
+  border-radius: 10px;
+  margin: 8px 0;
+}
+ main>.fix-banner{
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  background-color: #D2DBD2;
+  border-left:4px solid #3D5646;
+  border-radius: 10px;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 14px;
+ }

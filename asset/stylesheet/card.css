@@ -90,3 +90,45 @@
   background-color: #A27B5C;
   border-radius: 13px;
 }
+
+/* Movie detail */
+.marque-card{
+  margin: 18px 0;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+}
+.marque-card>div{
+  width: 90%;
+  padding: 13px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 13px;
+  background-color: #DCD7C90F;
+  border-radius: 10px;
+}
+.marque-card>div>img{
+  width: 25%;
+  border-radius: 8px;
+}
+
+.marque-card>div>div>h3{
+  color: #C1C4BC;
+  font-size: 17px;
+  width: fit-content;
+}
+.marque-card>div>div>p{
+  color: #C1C4BC;
+  font-size: 12px;
+  font-weight: 600;
+  width: fit-content;
+}
+.marque-card>div>div>a{
+  color: #D9C8B5;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
