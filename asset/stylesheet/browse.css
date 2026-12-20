@@ -29,6 +29,7 @@
 .genre{
   border: 1px solid #2C363929;
   border-radius: 14px;
+  margin-top: 20px;
 }
 .collapse{
   display: flex;

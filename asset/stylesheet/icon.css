@@ -25,58 +25,6 @@
   color: #e1c2a8;
 }
 
-.nav-menu>.signup-btn {
-  padding: 8px 12px;
-  background-color: #A27B5C;
-  border-radius: 50px;
-
-}
-
-.nav-menu>.signup-btn>p>a {
-  color: #20282A;
-}
-
-.nav-menu {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 8px;
-
-}
-
-.nav-menu>div>p {
-  margin: 0;
-}
-
-.nav-menu>div>p>a {
-  text-decoration: none;
-  color: #C1C4BC;
-}
-
-.nav-menu>div {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 14px;
-  font-weight: 600;
-  gap: 7px;
-  padding: 8px 12px;
-}
-
-.nav-menu>div>img {
-  height: 15px;
-}
-
-.nav-menu>.choosed {
-  background-color: #A27B5C42;
-
-  border-radius: 50px;
-}
-
-.nav-menu>.choosed>p>a {
-  color: #D9C8B5;
-}
 
 /* login & register icon */
 .card>.right>img {

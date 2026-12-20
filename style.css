@@ -6,6 +6,7 @@
 @import url(asset/stylesheet/homepage.css);
 @import url(asset/stylesheet/card.css);
 @import url(asset/stylesheet/browse.css);
+@import url(asset/stylesheet/transaction.css);
 body{
   margin: 0;
   background-color: #2C3639;

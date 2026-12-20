@@ -26,7 +26,7 @@
   margin: 0 16px 0 16px;
   font-size: 16px;
 }
-.three-card>div>.pg{
+.pg{
   font-size: 11px;
   margin: 0px;
   padding: 4px 8px;
@@ -35,6 +35,8 @@
   width: max-content;
   font-weight: 700;
   color: #2C3639;
+}
+.three-card>div>.pg{
   position: absolute;
   top: 10px;
   left: 10px;

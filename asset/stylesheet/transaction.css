@@ -1,0 +1,205 @@
+main>div{
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+div.det-mov{
+  height: 20%;
+  padding: 22px;
+  background-color: #DCD7C9;
+  display: flex;
+  flex-direction: row;
+  border-radius: 20px;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+div.det-mov>div>div{
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+.det-mov>div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.det-top{
+  display: flex;
+  flex-direction: row;
+}
+
+.det-top>p{
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 9px;
+  border-radius: 17px;
+  background-color: #2C36391A;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
+div.det-mov>img{
+  width: 8%;
+  border-radius: 10px;
+}
+.det-bot>p{
+  color: #4E5B5B;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+}
+.det-mov>a{
+  padding: 8px 14px;
+  border-radius: 30px;
+  border: 1px solid #2C36393D;
+  color: #2C3639;
+  height: fit-content;
+  font-weight: 600;
+  font-size: 13px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  margin-left: 35%;
+}
+.seat-desc{
+  display: flex;
+  flex-direction: row;
+  gap: 7px;
+}
+.seat-desc>button{
+  width: 17px;
+  height: 17px;
+  background: none;
+  border: none;
+  background-color: #3F4E4F;
+  border-radius: 5px 5px 3px 3px;
+  margin-left: 7px;
+  border: 1px solid #DCD7C959;
+}
+.seat-desc>img{
+  width: 14px;
+  margin-left: 7px;
+}
+.seat-desc>p, .seat-chs>div>p{
+  font-size: 13px;
+  font-weight: 500;
+  color: #C1C4BC;
+}
+.seat-chs>p{
+  background-color: #DCD7C9;
+  width: 80%;
+  padding: 8px 0px;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+  border-radius: 100px 100px 0 0;
+}
+.seat{
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 26px;
+  color: #9DA5A0;
+}
+div.price-count{
+  background-color: #DCD7C9;
+  width: 30%;
+  height: fit-content;
+  padding: 20px;
+  border-radius: 20px;
+}
+.price-count>p, .price-count>div>p{
+  color: #4E5B5B;
+  font-size: 14px;
+}
+.price-count>h3{
+  font-size: 18px;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+.price-count>h3>img{
+  width: 20px;
+}
+.price-count>div{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.bot-msg{
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  gap: 4px;
+  margin-top: 8px;
+}
+.total-price{
+  padding: 10px 0;
+  border-top: 1px dashed #2C363929;
+  border-bottom: 1px solid #2C363929;
+  justify-content: space-between;
+}
+.item-price{
+  padding-top: 10px;
+  justify-content: space-between;
+
+}
+.disc-price{
+  padding-bottom: 10px;
+  justify-content: space-between;
+}
+div>.disc-price>p, div>.item-price>p{
+  color: #2C3639;
+  font-weight: 500;
+}
+div>div>.promo-code{
+  color: #2C3639;
+  font-weight: 500;
+  padding: 5px 10px;
+  border: 1px dashed #2C363952;
+  border-radius: 10px;
+  background-color: #C9C2B3;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  margin-left: 4px;
+}
+.code-in{
+  margin: 10px 8px 30px 0;
+}
+.code-in>input{
+  border: 1px solid #2C363938;
+  border-radius: 30px;
+  height: 32px;
+  width: 80%;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 14px;
+  margin-right: 8px;
+}
+.code-in>button{
+  background: none;
+  background-color: #A27B5C;
+  border: none;
+  border-radius: 20px;
+  height: 32px;
+  width: 20%;
+  font-weight: 600;
+  font-size: 13px;
+  font-family: "Space Grotesk", sans-serif;
+}
+.price-count>button{
+  height: 50px;
+  width: 100%;
+  background: none;
+  border: none;
+  background-color: #A27B5C;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 100px;
+  margin-top: 16px;
+}

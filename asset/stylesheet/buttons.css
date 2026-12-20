@@ -23,6 +23,74 @@
   color: #DCD7C9;
   text-decoration: none;
 }
+.nav-menu>.signup-btn {
+  padding: 8px 12px;
+  background-color: #A27B5C;
+  border-radius: 50px;
+
+}
+
+.nav-menu>.signup-btn>a {
+  color: #20282A;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+
+}
+
+.nav-menu>div>a {
+  text-decoration: none;
+  color: #C1C4BC;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-menu>div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 7px;
+  padding: 8px 12px;
+}
+
+.nav-menu>div>a>img {
+  height: 15px;
+}
+
+.nav-menu>.choosed {
+  background-color: #A27B5C42;
+  border-radius: 50px;
+}
+
+.nav-menu>.choosed>a {
+  color: #D9C8B5;
+}
+.profile-btn{
+  padding: 6px;
+  background-color: #DCD7C90F;
+  border-radius: 30px;
+}
+.profile-btn>a>p{
+  font-size: 13px;
+  font-weight: 700;
+  color: #20282A;
+  padding: 6px 10px;
+  background-color: #A27B5C;
+  border-radius: 50px;
+}
+.profile-btn>a>div>.btm{
+  font-size: 10px;
+  color: #D9C8B5;
+}
 
 
 /* Form login & register */
@@ -74,3 +142,50 @@
   gap: 8px;
   font-family: "Space Grotesk", sans-serif;
 }
+
+/* seat select */
+.seat-chs{
+  padding: 30px;
+  background-color: #20282A;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.seat>.seat-l{
+  display: grid;
+  grid-template-columns: repeat(6, auto);
+  grid-template-rows: repeat(6, auto);
+  gap: 5px;
+}
+.seat-l>p{
+  padding: 4px;
+}
+.seat>.seat-r{
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  grid-template-rows: repeat(6, auto);
+  gap: 5px;
+}
+.seat>div>button{
+  width: 32px;
+  height: 32px;
+  background: none;
+  border: none;
+  background-color: #3F4E4F;
+  border-radius: 9px 9px 5px 5px;
+  border: 1px solid #DCD7C959;
+  color: #9DA5A0;
+}
+div>button.selected{
+  border: none;
+  background-color: #A27B5C;
+}
+div>button.taken{
+  color: #DCD7C933;
+  background-color: transparent;
+  border: 1px dashed #DCD7C933;
+  font-size: 10px;
+}
+
