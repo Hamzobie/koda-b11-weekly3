@@ -106,7 +106,7 @@ main>.lr{
     border-radius: 0px 30px 30px 0px;
 
 }
-div>form{
+.form-f>form{
     display: flex;
     flex-direction: column;
 }

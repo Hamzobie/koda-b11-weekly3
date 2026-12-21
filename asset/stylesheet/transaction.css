@@ -82,7 +82,7 @@ div.det-mov>img{
 }
 div.price-count{
   background-color: #DCD7C9;
-  width: 30%;
+  width: 35%;
   height: fit-content;
   padding: 20px;
   border-radius: 20px;
@@ -189,10 +189,49 @@ div>div>.disc-apply{
 
 .pay-mtd{
   background-color: #DCD7C9;
-  width: 100%;
+  width: 96%;
   border-radius: 20px;
+  padding: 20px;
 }
 
-div.mtd>form>input>{
+div.mtd>form{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.mtd>form>div{
+  display: flex;
+  flex-direction: row;
+  padding: 14px 15px;
+  background-color: #E9E5DC;
+  width: 45%;
+  border-radius: 14px;
+  border: 1px solid #2C363938;
+  gap: 10px;
+  align-items: center;
+}
+.mtd>form>div>img:nth-child(2){
   height: 18px;
+  padding: 10px;
+  background-color: #C9C2B3;
+  border-radius: 8px;
+}
+.mtd>form>div>img:nth-child(4){
+  margin-left: auto;
+  opacity: 0;
+}
+.mtd>form>.used{
+  background-color: #D9C8B5;
+}
+.mtd>form>.used>img:nth-child(4){
+  opacity: 1;
+}
+.mtd>form>div>div>p:nth-child(2){
+  font-size: 12px;
+  color: #4E5B5B;
+}
+.mtd>form>div>div>p:nth-child(1){
+  font-weight: 700;
 }

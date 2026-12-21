@@ -217,12 +217,14 @@ div>button.taken{
   width: 100%;
   background: none;
   border: none;
-  background-color: #A27B5C;
   font-family: "Space Grotesk", sans-serif;
   font-size: 16px;
   font-weight: 700;
   border-radius: 100px;
   margin-top: 16px;
+}
+.price-count>button>img{
+  height: 16px;
 }
 .seat-desc>button{
   width: 17px;
@@ -246,7 +248,7 @@ div>button.taken{
   flex-direction: row;
   align-items: center;
   gap: 4px;
-  margin-left: 35%;
+  margin-left: auto;
 }
 .price-count>.pay{
   display: flex;
@@ -254,6 +256,15 @@ div>button.taken{
   align-items: center;
   justify-content: center;
   gap: 4px;
+  background-color: #A27B5C;
+}
+.price-count>.btp{
+  border: #2C3639 1px solid;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
 }
 
 /* show detail */
