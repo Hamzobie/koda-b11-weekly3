@@ -8,6 +8,7 @@
 @import url(asset/stylesheet/card.css);
 @import url(asset/stylesheet/browse.css);
 @import url(asset/stylesheet/transaction.css);
+@import url(asset/stylesheet/my-ticket.css);
 body{
   margin: 0;
   background-color: #2C3639;

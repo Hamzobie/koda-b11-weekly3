@@ -1,0 +1,142 @@
+.ticket-ttl{
+  color: #DCD7C9;
+}
+.ticket-ttl>h1{
+  font-size: 43px;
+}
+.ticket-ttl>p{
+  font-size: 15px;
+}
+.ticket-ttl>div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.ticket-filter>button{
+  background: none;
+  border: none;
+  background-color: #DCD7C929;
+  padding: 8px 16px;
+  border: 1px solid #DCD7C938;
+  font-family: "Space Grotesk", sans-serif;
+  color: #C1C4BC;
+  font-weight: 600;
+}
+.ticket-filter{
+  display: grid;
+  grid-template-columns: repeat(3,max-content);
+  border-radius: 50px;
+  border: 1px solid #DCD7C938;
+  width: fit-content;
+  font-size: 13px;
+  font-weight: 600;
+}
+main>.ticket-count{
+  color: #DCD7C9;
+  margin-bottom: 20px;
+}
+.ticket-list{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.ticket-filter>.selected{
+  color: #20282A;
+  background-color: #A27B5C;
+}
+.ticket-filter>button:nth-child(1){
+  border-radius: 50px 0 0 50px;
+}
+.ticket-filter>button:nth-child(3){
+  border-radius: 0 50px 50px 0;
+}
+.ticket-crd>div>p>img{
+  width: 13px;
+}
+.ticket-crd{
+  background-color: #DCD7C9;
+  width: fit-content;
+  border-radius: 20px;
+}
+.ticket-crd>div{
+  padding: 0 16px;
+}
+.ticket-crd>div:nth-child(1){
+  background-color: #3F4E4F;
+  border-radius: 20px 20px 0 0;
+  color: #DCD7C9;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+}
+p.conf-banner{
+  font-size: 11px;
+  color: #2C3639;
+  padding: 5px 10px;
+  background-color: #DCD7C9;
+  border-radius: 20px;
+  width: max-content;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+p.conf-banner>img{
+  width: 11px;
+}
+.ticket-crd>div:nth-child(2)>p{
+  display: grid;
+  color: #4E5B5B;
+  font-size: 13px;
+  grid-template-columns: repeat(2, max-content);
+  gap: 4px;
+  align-items: center;
+}
+.ticket-crd>div:nth-child(4){
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: end;
+  gap: 50px;
+  padding: 14px 0;
+  margin: 0 16px;
+  border-top: 1px dashed #4E5B5B;
+}
+.ticket-crd>div:nth-child(4)>div:nth-child(1)>p{
+  color: #4E5B5B;
+  font-size: 10px;
+}
+.ticket-crd>div:nth-child(4)>div:nth-child(2){
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 4px;
+}
+.ticket-crd>div:nth-child(4)>div>button>img{
+  width: 14px;
+}
+.ticket-crd>div:nth-child(4)>div>button{
+  font-family: "Space Grotesk", sans-serif;
+  padding: 8px;
+  border-radius: 40px;
+  background: none;
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 4px;
+  align-items: center;
+  font-weight: 600;
+  font-size: 13px;
+  border: none;
+}
+.ticket-crd>div:nth-child(4)>div>button:nth-child(1){
+  background-color: #C9C2B3;
+  border: 1px solid #2C36392E;
+}
+.ticket-crd>div:nth-child(4)>div>button:nth-child(2){
+  background-color: #8A4B3C;
+  color: #DCD7C9;
+}
+

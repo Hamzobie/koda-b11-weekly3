@@ -150,7 +150,7 @@ div>div>.promo-code{
   flex-wrap: wrap;
   gap: 4px;
 }
-div>.sltd-seat>p{
+div.sltd-seat>p{
   padding: 5px 10px;
   font-size: 12px;
   font-weight: 600;
