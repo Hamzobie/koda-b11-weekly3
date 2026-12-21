@@ -143,6 +143,7 @@ div>div>.promo-code{
   align-items: center;
   gap: 4px;
   margin-left: 4px;
+  font-size: 14px;
 }
 .sltd-seat{
   display: flex;
@@ -185,3 +186,13 @@ div>div>.disc-apply{
   right: 20px;
   font-size: 14px;
  }
+
+.pay-mtd{
+  background-color: #DCD7C9;
+  width: 100%;
+  border-radius: 20px;
+}
+
+div.mtd>form>input>{
+  height: 18px;
+}

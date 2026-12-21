@@ -168,7 +168,7 @@
   grid-template-rows: repeat(6, auto);
   gap: 5px;
 }
-.seat>div>button{
+.seat>div>button, .seat>div>a>button{
   width: 32px;
   height: 32px;
   background: none;
