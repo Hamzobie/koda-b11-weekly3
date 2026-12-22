@@ -235,3 +235,69 @@ div.mtd>form{
 .mtd>form>div>div>p:nth-child(1){
   font-weight: 700;
 }
+.mtd>form>div>input{
+  border-color: #6F523A;
+}
+.receipt>img{
+  padding: 18px;
+  background-color: #6F523A;
+  border-radius: 40px;
+}
+.receipt{
+  color: #DCD7C9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 55%;
+  margin-inline: auto;
+}
+.receipt>div>div{
+  display: grid;
+  grid-template-columns: repeat(2,auto);
+}
+.receipt>div{
+  background-color: #DCD7C9;
+  color: #2C3639;
+  padding: 22px;
+  border-radius: 0 0 22px 22px;
+  width: 100%;
+}
+.receipt>div:nth-child(4){
+  color: #DCD7C9;
+  background-color: #3F4E4F;
+  width: 100%;
+  border-radius: 22px 22px 0 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.receipt>div:nth-child(4)>div{
+  display: flex;
+  flex-direction: column;
+}
+.receipt>div:nth-child(4)>div>p:nth-child(1){
+  background-color: #D2DBD2;
+  color: #3D5646;
+  padding: 5px 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  border-radius: 30px;
+}
+.receipt>div>.to-col{
+  display: flex;
+  flex-direction: column;
+}
+.receipt>div>p{
+  text-align: center;
+}
+.receipt>div>img{
+  width: 100%;
+  margin: 10px 0;
+}
+div>div.top-dashed{
+  border-top: 1px dashed #2C363947;
+  padding: 8px 0;
+}

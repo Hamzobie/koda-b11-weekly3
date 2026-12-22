@@ -290,3 +290,31 @@ a.dark{
   border: 1px solid #DCD7C947;
   color: #DCD7C9;
 }
+
+/* Payment Confirmed */
+.receipt>.bot-btn>a{
+  padding: 12px 18px;
+  margin: 18px 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin: auto;
+  gap: 4px;
+  border-radius: 30px;
+  color: #2C3639;
+}
+.receipt>.bot-btn{
+  background-color: transparent;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+.receipt>.bot-btn>a:nth-child(1){
+  background-color: #A27B5C;
+}
+.receipt>.bot-btn>a:nth-child(2){
+  background-color: #C9C2B3;
+}
+.receipt>.bot-btn>a:nth-child(3){
+  color: #DCD7C9;
+}
