@@ -10,6 +10,7 @@
 @import url(asset/stylesheet/transaction.css);
 @import url(asset/stylesheet/my-ticket.css);
 @import url(asset/stylesheet/user.css);
+@import url(asset/stylesheet/admin.css);
 
 body{
   margin: 0;
