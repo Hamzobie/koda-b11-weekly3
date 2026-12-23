@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tickets</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <nav>
+      <div>
+        <div class="nav-icon">
+          <img src="../asset/img/logo.svg" alt="Logo Cinepop" class="icon">
+          <p>Cine<span>Pop</span></p>
+        </div>
+        <div class="nav-menu">
+          <div >
+            <a href="../pages/homepage.html"><img src="../asset/img/logo-gold.svg" alt="film">Now Showing</a>
+          </div>
+          <div>
+            <a href="../pages/browse-movies.html"><img src="../asset/img/search.svg" alt="search">Search movies</a>
+          </div>
+          <div class="choosed">
+            <a href="login.html"><img src="../asset/img/promo.svg" alt="log in">My Tickets</a>
+          </div>
+          <div class="profile-btn">
+            <a href="register.html">
+              <p>B</p>
+              <div>
+                <p>Bruce</p>
+                <p class="btm">Customer</p>
+              </div>
+              <img src="../asset/img/collapse-down.svg" alt="collapse">
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="profile-col">
+        <a href="" class="choosed"><img src="../asset/img/profile.svg" alt="icon">Profile</a>
+        <a href=""><img src="../asset/img/log-out.svg" alt="icon">Log out</a>
+      </div>
+      <div class="top">
+        <div class="welcome">
+          <img src="../asset/img/profile.svg" alt="Logo CinePop">
+          <p>MY ACCOUNT</p>
+        </div>
+        <h1>Your Profile</h1>
+        <div>
+          <p>Update your personal details, photo, email address, and password.</p>
+          <a href=""><img src="../asset/img/backicon.svg" alt="icon">Back to movies</a>
+        </div>
+      </div>
+      <div class="profile">
+        <div class="card-profile">
+          <p>B</p>
+          <h2>Bruce</h2>
+          <p>bruce@cinepop.net</p>
+          <p><img src="../asset/img/profile-brown.svg" alt=""> Customer</p>
+          <div>
+            <p><img src="../asset/img/calendar.svg" alt="">Member since</p>
+            <p>Thu, 17 Dec 2026</p>
+          </div>
+        </div>
+        <div class="change-prof">
+          <div>
+            <div>
+              <h2><img src="../asset/img/profile-brown.svg" alt="icon">Personal info</h2>
+              <p>Your name, phone number, and profile photo.</p>
+            </div>
+            <div class="change-pict">
+              <div>
+                <p>B</p>
+              </div>
+              <div>
+                <h4>Profile Photo</h4>
+                <p>PNG, JPEG, or WebP up to 5 MB. Your photo is cropped to a square.</p>
+                <div class="img-btn">
+                  <button><img src="../asset/img/upload-dark.svg" alt="icon">Upload photo</button>
+                  <button><img src="../asset/img/trash-dark.svg" alt="icon">Remove photo</button>
+                </div>
+              </div>
+            </div>
+            <div class="form-change">
+              <form action="">
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name">
+                <p>Between 2 and 60 characters.</p>
+                <label for="phone">Phone number<span>(optional)</span></label>
+                <input type="text" id="phone">
+                <p>Digits, spaces, + and - are allowed. Leave empty to remove it.</p>
+                <button><img src="../asset/img/save-dark.svg" alt="icon">Save personal info</button>
+              </form>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h2><img src="../asset/img/mail-brown.svg" alt="icon">Email address</h2>
+              <p>Change the email address you use to sign in.</p>
+            </div>
+            <div class="form-change">
+              <form action="">
+                <label for="email">Current email</label>
+                <input type="text" id="email" disabled>
+                <label for="new-email">New email addrress</label>
+                <input type="text" id="new-email">
+                <p>You will use this email to log in from now on.</p>
+                <label for="pass">Current password</label>
+                <input type="password" id="pass">
+                <button><img src="../asset/img/mail-dark.svg" alt="icon">Update email</button>
+              </form>
+            </div>
+          </div>
+          <div>
+            <div>
+              <h2><img src="../asset/img/lock-brown.svg" alt="icon">Password</h2>
+              <p>Choose a new password for your account.</p>
+            </div>
+            <div class="form-change">
+              <form action="">
+                <label for="cur-pass">Current password</label>
+                <input type="password" id="cur-pass">
+                <label for="new-pass">New Password</label>
+                <input type="password" id="new-pass">
+                <label for="con-pass">Current password</label>
+                <input type="password" id="con-pass">
+                <p>Digits, spaces, + and - are allowed. Leave empty to remove it.</p>
+                <button><img src="../asset/img/logo.svg" alt="icon">Save personal info</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <div>
+          <div class="foot-icon">
+            <img src="../asset/img/logo.svg" alt="Logo Cinepop">
+            <p>Cine<span>Pop</span></p>
+          </div>
+          <div class="foot-msg">
+            <p>Pick tonight's movie, choose your seat, and walk in
+              with a ticket already in your pocket.</p>
+          </div>
+        </div>
+        <div class="foot-menu">
+          <div>
+            <p><span>Explore</span></p>
+            <p>Now Showing</p>
+            <p>Browse all movies</p>
+            <p>Log in</p>
+            <p>Sign up</p>
+          </div>
+          <div>
+            <p><span>Box Office</span></p>
+            <p>Admin panel</p>
+            <p>Schedule</p>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p>© 2026 CinePop.</p>
+    </footer>
+  </body>
+</html>

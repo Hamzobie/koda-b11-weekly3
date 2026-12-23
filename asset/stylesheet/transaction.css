@@ -300,4 +300,8 @@ div.mtd>form{
 div>div.top-dashed{
   border-top: 1px dashed #2C363947;
   padding: 8px 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
 }

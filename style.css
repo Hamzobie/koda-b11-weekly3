@@ -9,6 +9,8 @@
 @import url(asset/stylesheet/browse.css);
 @import url(asset/stylesheet/transaction.css);
 @import url(asset/stylesheet/my-ticket.css);
+@import url(asset/stylesheet/user.css);
+
 body{
   margin: 0;
   background-color: #2C3639;
@@ -18,7 +20,7 @@ a{
   text-decoration: none;
   font-family: "Space Grotesk", sans-serif;
 }
-h1,h2,h3{
+h1,h2,h3,h4{
   font-family: "Baloo 2", sans-serif;
   margin: 0;
 }

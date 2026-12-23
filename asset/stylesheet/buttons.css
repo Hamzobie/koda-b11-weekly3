@@ -307,7 +307,7 @@ a.dark{
   background-color: transparent;
   display: flex;
   flex-direction: row;
-  width: 100%;
+  width: 90%;
 }
 .receipt>.bot-btn>a:nth-child(1){
   background-color: #A27B5C;
@@ -317,4 +317,9 @@ a.dark{
 }
 .receipt>.bot-btn>a:nth-child(3){
   color: #DCD7C9;
+}
+.profile-col>.choosed{
+  background-color: #A27B5C3D;
+  padding: 10px;
+  border-radius: 8px;
 }

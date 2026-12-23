@@ -139,4 +139,111 @@ p.conf-banner>img{
   background-color: #8A4B3C;
   color: #DCD7C9;
 }
-
+div.profile-col{
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  background-color: #20282A;
+  width: 150px;
+  font-size: 13px;
+  font-weight: 700;
+  gap: 10px;
+  border-radius: 12px;
+  position: absolute;
+  top: 60px;
+  right: 20px;
+}
+div.profile-col>a{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: #DCD7C9;
+  gap: 8px;
+  padding: 10px;
+}
+.hitamkan{
+  filter: opacity(0.1);
+}
+.ticket-pop{
+  position: fixed;
+  background-color: #DCD7C9;
+  width: 37%;
+  left: 30%;
+  top: 30px;
+  z-index: 1;
+  padding: 10px;
+  border-radius: 28px;
+}
+.ticket-pop>div:first-child{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 10px;
+  margin: 0 20px;
+}
+.pop-receipt{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #2C3639;
+  border-bottom: 1px solid #2C3639;
+  margin-inline: auto;
+  justify-items: center;
+  padding: 16px 0;
+}
+.pop-receipt>div{
+  width: 95%;
+  padding: 13px;
+  box-shadow: 1px 1px 4px 0;
+  border-radius: 0 0 22px 22px;
+}
+.pop-receipt>div:first-child{
+  color: #DCD7C9;
+  background-color: #3F4E4F;
+  border-radius: 20px 20px 0 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.pop-receipt>div:first-child>div:last-child>p{
+  background-color: #D2DBD2;
+  color: #3D5646;
+  padding: 5px 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  border-radius: 30px;
+}
+.pop-receipt>div>img{
+  width: 100%;
+}
+.to-row>div{
+  display: grid;
+  grid-template-columns: repeat(2,50%);
+}
+.ticket-pop>div:last-child{
+  height: 50px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 10px 20px;
+  gap: 18px;
+}
+.ticket-pop>div:last-child>a{
+  padding: 12px 20px;
+  border: 1px solid #20282A;
+  color: #20282A;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.ticket-pop>div:last-child>a:first-child{
+  background-color: #C9C2B3;
+}
+.ticket-pop>div:last-child>a:last-child{
+  background-color: #A27B5C;
+}
