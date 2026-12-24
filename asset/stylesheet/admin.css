@@ -152,6 +152,7 @@
 .up-table>thead>tr>th{
   text-align: left;
   padding: 12px;
+  color: #4E5B5B;
 }
 .up-table>thead>tr>th:first-child{
   border-radius: 20px 0 0 0 ;
@@ -216,4 +217,53 @@ td>progress{
 .top3>div>img{
   width: 40px;
   border-radius: 8px;
+}
+.booking{
+  padding: 22px;
+  background-color: #DCD7C9;
+  color: #20282A;
+  border-radius: 22px;
+  margin: 20px 0;
+}
+.booking>div:nth-child(2){
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.booking>div:nth-child(2)>a{
+  color: #6F523A;
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+  align-items: center;
+}
+.book-tab{
+  width: 100%;
+  background-color: #dedede;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+.book-tab>thead>tr>th{
+  background-color: #C9C2B3;
+  padding: 10px;
+  text-align: left;
+  color: #4E5B5B;
+}
+.book-tab>thead>tr>th:first-child{
+  border-radius: 20px 0 0 0;
+}
+.book-tab>thead>tr>th:last-child{
+  border-radius: 0 20px 0 0;
+}
+.book-tab>tbody>tr>td{
+  padding: 10px;
+}
+.book-tab>tbody>tr>td:last-child>p{
+  color: #3D5646;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 30px;
+  background-color: #D2DBD2;
 }

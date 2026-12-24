@@ -23,7 +23,7 @@
   padding: 8px 12px;
   border: 1px solid #2C363933;
   border-radius: 30px;
-  margin-left: 25%;
+  margin-left: auto;
   font-weight: 600;
 }
 .genre{
@@ -39,7 +39,7 @@
 .movie-slc{
   display: flex;
   flex-direction: row;
-  gap: 44px;
+  gap: 18px;
 }
 .genre>p{
   margin: 0px 0px 10px 16px;
@@ -69,5 +69,5 @@ div.movie-ls{
   display: grid;
   grid-template-columns: repeat(3, auto);
   grid-template-rows: repeat(2, auto);
-  gap: 22px;
+  gap: 18px;
 }
