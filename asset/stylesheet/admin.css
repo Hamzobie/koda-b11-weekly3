@@ -185,5 +185,35 @@ td>progress{
 .up-table>tbody>tr>td{
   padding: 10px 0;
 }
-
-
+.top-mov{
+  background-color: #DCD7C9;
+  padding: 22px;
+  border-radius: 22px;
+  color: #20282A;
+  width: 40%;
+  height: fit-content;
+}
+.top3>div{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+  font-size: 14px;
+  margin: 10px 0;
+  background-color: #C9C2B3;
+  padding: 10px;
+  border-radius: 10px;
+}
+.top3>div>p:first-child{
+  color: #D9C8B5;
+  padding: 5px 10px;
+  background-color: #2C3639;
+  border-radius: 50px;
+}
+.top3>div>div{
+  width: min-content;
+}
+.top3>div>img{
+  width: 40px;
+  border-radius: 8px;
+}
