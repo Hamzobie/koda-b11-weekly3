@@ -25,13 +25,6 @@ tr>th:first-child{
 tr>th:last-child{
   border-radius: 0 20px 0 0;
 }
-tr>.col-status{
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-}
 .col-occupancy>div{
   display: flex;
   flex-direction: row;

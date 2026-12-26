@@ -97,6 +97,9 @@ div.mtd>form {
 form>.dat-fltr>input {
   height: 20px;
 }
+form>.search-fltr>input{
+  height: 38px;
+}
 
 form>div>select {
   background: none;

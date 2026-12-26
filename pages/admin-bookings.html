@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page : Bookings</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <nav>
+      <div>
+        <div class="nav-icon">
+          <img src="../asset/img/logo.svg" alt="Logo Cinepop" class="icon">
+          <p>Cine<span>Pop</span></p>
+        </div>
+        <div class="nav-menu">
+          <div >
+            <a href="../pages/homepage.html"><img src="../asset/img/logo-gold.svg" alt="film">Now Showing</a>
+          </div>
+          <div>
+            <a href="../pages/browse-movies.html"><img src="../asset/img/search.svg" alt="search">Search movies</a>
+          </div>
+          <div class="choosed">
+            <a href="login.html"><img src="../asset/img/admin-brown.svg" alt="log in">Admin panel</a>
+          </div>
+          <div class="profile-btn">
+            <a href="register.html">
+              <p>A</p>
+              <div>
+                <p>Administrator</p>
+                <p class="btm">admin</p>
+              </div>
+              <img src="../asset/img/collapse-down.svg" alt="collapse">
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="admin">
+        <div class="admin-cat">
+          <div>
+            <p>BOX OFFICE</p>
+            <h3>CinePop</h3>
+          </div>
+          <div class="admin-catlist">
+            <button ><div><img src="../asset/img/admin-light.svg" alt="icon">Dashboard</div></button>
+            <button><div><img src="../asset/img/logo-light.svg" alt="icon">Movies</div> <span>51</span></button>
+            <button><div><img src="../asset/img/four-square-light.svg" alt="icon">Categories</div><span>10</span></button>
+            <button><div><img src="../asset/img/tv-light.svg" alt="icon">Studio</div><span>2</span></button>
+            <button><div><img src="../asset/img/calendar-light.svg" alt="icon">Schedules</div><span>42</span></button>
+            <button><div><img src="../asset/img/discount.svg" alt="icon">Promos</div><span>3</span></button>
+            <button class="sltd"><div><img src="../asset/img/promo-dark.svg" alt="icon">Bookigns</div><span>4</span></button>
+            <button><div><img src="../asset/img/user.svg" alt="icon">Users</div><span>2</span></button>
+          </div>
+          <div>
+            <p><img src="../asset/img/shield-light.svg" alt="">signed in as admin</p>
+          </div>
+        </div>
+        <div class="admin-info">
+          <div class="dash-title">
+            <h1>Bookings</h1>
+            <div>
+              <p>Review every ticket, inspect seats and totals, or cancel a booking to release its seats.</p>
+              <div class="dash-subtitle">
+                <button class="btn-transparant"><img src="../asset/img/calendar-light.svg" alt="icon">Schedules</button>
+              </div>
+            </div>
+          </div>
+          <div class="booking">
+            <div class="admin-sdlfilter">
+              <form action="">
+                <div class="search-fltr">
+                  <label for="filter-sdlmov">Search</label>
+                  <input type="search" placeholder="Code, customer, movie...">
+                </div>
+                <div class="stat-fltr">
+                  <label for="filter-sdlstat">Status</label>
+                  <select name="studio" id="filter-sdlstat" >
+                    <option value="">All statuses</option>
+                  </select>
+                </div>
+                <div class="mov-fltr">
+                  <label for="filter-sdlmov">Movie</label>
+                  <select name="studio" id="filter-sdlmov" >
+                    <option value="">All movie</option>
+                  </select>
+                </div>
+                <div class="per-fltr">
+                  <label for="filter-sdlper">Show period</label>
+                  <select name="period" id="filter-sdlper" >
+                    <option value="">All dates</option>
+                  </select>
+                </div>
+                <button class="clr-fltr"><img src="../asset/img/refresh-dark.svg" alt="icon">Clear</button>
+              </form>
+            </div>
+            <p>Showing 4 of 4 bookings · 4 confirmed · Rp 362.000 confirmed value</p>
+            <div>
+              <table class="book-tab">
+                <thead>
+                  <tr>
+                    <th>CODE</th>
+                    <th>CUSTOMER</th>
+                    <th>MOVIE & SHOW</th>
+                    <th>SEATS</th>
+                    <th>TOTAL</th>
+                    <th>STATUS</th>
+                    <th>ACTIONS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
+                      <p><b>Bruce</b></p>
+                      <p>bruce@cinepop.net</p>
+                    </td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
+                      <p><b>2 seats</b></p>
+                      <p>D4, D5</p>
+                    </td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
+                    <td class="col-action">
+                      <button class="btn-editmov"><img src="../asset/img/promo-dark.svg" alt="icon">Ticket</button>
+                      <button class="btn-deletemov"><img src="../asset/img/circled-cros-dark.svg" alt="icon">Cancel</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
+                      <p><b>Bruce</b></p>
+                      <p>bruce@cinepop.net</p>
+                    </td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
+                      <p><b>2 seats</b></p>
+                      <p>D4, D5</p>
+                    </td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
+                    <td class="col-action">
+                      <button class="btn-editmov"><img src="../asset/img/promo-dark.svg" alt="icon">Ticket</button>
+                      <button class="btn-deletemov"><img src="../asset/img/circled-cros-dark.svg" alt="icon">Cancel</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
+                      <p><b>Bruce</b></p>
+                      <p>bruce@cinepop.net</p>
+                    </td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
+                      <p><b>2 seats</b></p>
+                      <p>D4, D5</p>
+                    </td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
+                    <td class="col-action">
+                      <button class="btn-editmov"><img src="../asset/img/promo-dark.svg" alt="icon">Ticket</button>
+                      <button class="btn-deletemov"><img src="../asset/img/circled-cros-dark.svg" alt="icon">Cancel</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
+                      <p><b>Bruce</b></p>
+                      <p>bruce@cinepop.net</p>
+                    </td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
+                      <p><b>2 seats</b></p>
+                      <p>D4, D5</p>
+                    </td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
+                    <td class="col-action">
+                      <button class="btn-editmov"><img src="../asset/img/promo-dark.svg" alt="icon">Ticket</button>
+                      <button class="btn-deletemov"><img src="../asset/img/circled-cros-dark.svg" alt="icon">Cancel</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <div>
+          <div class="foot-icon">
+            <img src="../asset/img/logo.svg" alt="Logo Cinepop">
+            <p>Cine<span>Pop</span></p>
+          </div>
+          <div class="foot-msg">
+            <p>Pick tonight's movie, choose your seat, and walk in
+              with a ticket already in your pocket.</p>
+          </div>
+        </div>
+        <div class="foot-menu">
+          <div>
+            <p><span>Explore</span></p>
+            <p>Now Showing</p>
+            <p>Browse all movies</p>
+            <p>Log in</p>
+            <p>Sign up</p>
+          </div>
+          <div>
+            <p><span>Box Office</span></p>
+            <p>Admin panel</p>
+            <p>Schedule</p>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p>© 2026 CinePop.</p>
+    </footer>
+  </body>
+</html>
