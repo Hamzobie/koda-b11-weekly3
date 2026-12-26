@@ -13,6 +13,7 @@
 @import url(asset/stylesheet/admin.css);
 @import url(asset/stylesheet/all-tag.css);
 @import url(asset/stylesheet/table.css);
+@import url(asset/stylesheet/form.css);
 
 body{
   margin: 0;
@@ -39,6 +40,9 @@ th{
 button{
   background: none;
   border: none;
+}
+label{
+  font-family: "Space Grotesk", sans-serif;
 }
 
 /* font

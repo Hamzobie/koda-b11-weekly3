@@ -22,38 +22,45 @@ tr>th:first-child{
 tr>th:last-child{
   border-radius: 0 20px 0 0;
 }
-td>progress{
-  width: 60%;
-}
-.up-table>tbody>tr>td:last-child{
+tr>.col-status{
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center;
   gap: 4px;
 }
-td.col-movie>div>img{
-  width: 50px;
+.col-occupancy>div{
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+}
+.col-occupancy>div>p, .col-occupancy>p{
+  font-size: 12px;
+}
+.col-movie>div>img{
+  width: 40px;
   border-radius: 10px;
 }
-td.col-movie>div{
+.col-movie>div{
   display: flex;
   flex-direction: row;
   gap: 8px;
 }
-td.col-movie>div>p{
+.col-movie>div>div>p{
+  font-size: 12px;
+}
+.col-when>div>p:last-child{
   font-size: 12px;
 }
 tr>td{
   padding: 10px;
 }
-
-td.col-action{
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
+.col-action{
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  align-items: center;
   gap: 8px;
-  width: 60%;
+  justify-content: left;
 }
 
 /* admin : studios */

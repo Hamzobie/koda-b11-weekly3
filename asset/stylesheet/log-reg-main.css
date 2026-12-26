@@ -103,10 +103,7 @@ main>.lr{
     border-radius: 0px 30px 30px 0px;
 
 }
-.form-f>form{
-    display: flex;
-    flex-direction: column;
-}
+
 .aside>div>p{
     margin: 0;
     color: #4E5B5B;
@@ -123,22 +120,7 @@ main>.lr{
     font-size: 11px;
     font-weight: 700;
 }
-div>form>label{
-    font-size: 13px;
-    font-weight: 600;
-    font-family: "Space Grotesk", sans-serif;
-    color: #2C3639;
-    margin-top: 20px;
-}
-div>form>input{
-    font-family: "Space Grotesk", sans-serif;
-    height: 45px;
-    color: #6F7B79;
-    border: 1px solid #2C363938;
-    border-radius: 10px;
-    margin-top: 6px;
-    background-color: #E9E5DC;
-}
+
 
 .create-acc{
     margin-top: 20px;

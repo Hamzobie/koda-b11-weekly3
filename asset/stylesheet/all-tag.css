@@ -1,9 +1,9 @@
 /* admin-movies */
 .genre-tag{
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, auto);
   gap: 8px;
+  width: fit-content;
 }
 .genre-tag>p{
   padding: 6px 10px;
@@ -16,7 +16,7 @@
   align-items: center;
   gap: 4px;
   border: 1px solid #2C363929;
-  margin-left: 10px;
+  width: fit-content;
 }
 .tag-scifi{
  background-color: #D2DBD2;

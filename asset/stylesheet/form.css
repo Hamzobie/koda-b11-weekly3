@@ -1,0 +1,118 @@
+/* Login & register */
+div>form>label {
+  font-size: 13px;
+  font-weight: 600;
+  font-family: "Space Grotesk", sans-serif;
+  color: #2C3639;
+  margin-top: 20px;
+}
+
+div>form>input,
+div>form>div>input {
+  font-family: "Space Grotesk", sans-serif;
+  height: 30px;
+  color: #6F7B79;
+  border: 1px solid #2C363938;
+  border-radius: 10px;
+  margin-top: 6px;
+  background-color: #E9E5DC;
+  padding: 8px 13px;
+}
+
+.form-f>form {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* transaction */
+div.mtd>form {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.mtd>form>div {
+  display: flex;
+  flex-direction: row;
+  padding: 14px 15px;
+  background-color: #E9E5DC;
+  width: 45%;
+  border-radius: 14px;
+  border: 1px solid #2C363938;
+  gap: 10px;
+  align-items: center;
+}
+
+.mtd>form>div>img:nth-child(2) {
+  height: 18px;
+  padding: 10px;
+  background-color: #C9C2B3;
+  border-radius: 8px;
+}
+
+.mtd>form>div>img:nth-child(4) {
+  margin-left: auto;
+  opacity: 0;
+}
+
+.mtd>form>.used {
+  background-color: #D9C8B5;
+}
+
+.mtd>form>.used>img:nth-child(4) {
+  opacity: 1;
+}
+
+.mtd>form>div>div>p:nth-child(2) {
+  font-size: 12px;
+  color: #4E5B5B;
+}
+
+.mtd>form>div>div>p:nth-child(1) {
+  font-weight: 700;
+}
+
+.mtd>form>div>input {
+  border-color: #6F523A;
+}
+
+/* admin */
+.admin-sdlfilter>form {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  gap: 8px;
+  align-items: end;
+  font-weight: 700;
+  width: 100%;
+}
+
+.admin-sdlfilter>form>div {
+  display: flex;
+  flex-direction: column;
+}
+
+form>.dat-fltr>input {
+  height: 20px;
+}
+
+form>div>select {
+  background: none;
+  background-color: #E9E5DC;
+  border-radius: 10px;
+  color: #6F7B79;
+  border: 1px solid #2C363938;
+  padding: 10px 13px;
+}
+
+.clr-fltr {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid #2C36393D;
+  width: fit-content;
+  border-radius: 30px;
+}
