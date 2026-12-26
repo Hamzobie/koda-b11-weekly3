@@ -66,9 +66,9 @@
             <h1>Dashboard</h1>
             <div>
               <p>Welcome back, Administator. Here is how CinePop is doing.</p>
-              <div>
-                <p><img src="../asset/img/logo-light.svg" alt="icon">Movies</p>
-                <p><img src="../asset/img/calendar.svg" alt="icon">Manage schedules</p>
+              <div class="dash-subtitle">
+                <button><img src="../asset/img/logo-light.svg" alt="icon">Movies</button>
+                <button><img src="../asset/img/calendar.svg" alt="icon">Manage schedules</button>
               </div>
             </div>
           </div>
@@ -99,7 +99,7 @@
             </div>
           </div>
           <div class="upcoming">
-            <div>
+            <div class="up-title">
               <h3>upcoming showtimes</h3>
               <div>
                 <p>The next screenings on the calendar</p>
@@ -116,115 +116,115 @@
                   </thead>
                   <tbody>
                     <tr>
-                      <td>
+                      <td class="col-movie">
                         <img src="../asset/img/wildwood.jpg" alt="poster">
                         <div>
                           <h4>Wildwood</h4>
                           <p>PG-13 · 2h 12m</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-when">
                         <div>
                           <p><b>Today</b></p>
                           <p>18:00</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-occupancy">
                         <progress max="96" value="0"></progress>
                         <p>0/96</p>
                       </td>
                     </tr>
                     <tr>
-                      <td>
+                      <td class="col-movie">
                         <img src="../asset/img/wildwood.jpg" alt="poster">
                         <div>
                           <h4>Wildwood</h4>
                           <p>PG-13 · 2h 12m</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-when">
                         <div>
                           <p><b>Today</b></p>
                           <p>18:00</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-occupancy">
                         <progress max="96" value="0"></progress>
                         <p>0/96</p>
                       </td>
                     </tr>
                     <tr>
-                      <td>
+                      <td class="col-movie">
                         <img src="../asset/img/wildwood.jpg" alt="poster">
                         <div>
                           <h4>Wildwood</h4>
                           <p>PG-13 · 2h 12m</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-when">
                         <div>
                           <p><b>Today</b></p>
                           <p>18:00</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-occupancy">
                         <progress max="96" value="0"></progress>
                         <p>0/96</p>
                       </td>
                     </tr>
                     <tr>
-                      <td>
+                      <td class="col-movie">
                         <img src="../asset/img/wildwood.jpg" alt="poster">
                         <div>
                           <h4>Wildwood</h4>
                           <p>PG-13 · 2h 12m</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-when">
                         <div>
                           <p><b>Today</b></p>
                           <p>18:00</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-occupancy">
                         <progress max="96" value="0"></progress>
                         <p>0/96</p>
                       </td>
                     </tr>
                     <tr>
-                      <td>
+                      <td class="col-movie">
                         <img src="../asset/img/wildwood.jpg" alt="poster">
                         <div>
                           <h4>Wildwood</h4>
                           <p>PG-13 · 2h 12m</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-when">
                         <div>
                           <p><b>Today</b></p>
                           <p>18:00</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-occupancy">
                         <progress max="96" value="0"></progress>
                         <p>0/96</p>
                       </td>
                     </tr>
                     <tr>
-                      <td>
+                      <td class="col-movie">
                         <img src="../asset/img/wildwood.jpg" alt="poster">
                         <div>
                           <h4>Wildwood</h4>
                           <p>PG-13 · 2h 12m</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-when">
                         <div>
                           <p><b>Today</b></p>
                           <p>18:00</p>
                         </div>
                       </td>
-                      <td>
+                      <td class="col-occupancy">
                         <progress max="96" value="0"></progress>
                         <p>0/96</p>
                       </td>
@@ -287,60 +287,136 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <td><p><b>CP-DNKMN9</b></p></td>
-                    <td>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
                       <p><b>Bruce</b></p>
                       <p>bruce@cinepop.net</p>
                     </td>
-                    <td><p><b>Avengers: Doomsday</b></p></td>
-                    <td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
                       <p><b>2 seats</b></p>
                       <p>D4, D5</p>
                     </td>
-                    <td><p><b>Rp 72.000</b></p></td>
-                    <td><p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p></td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
                   </tr>
                   <tr>
-                    <td><p><b>CP-DNKMN9</b></p></td>
-                    <td>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
                       <p><b>Bruce</b></p>
                       <p>bruce@cinepop.net</p>
                     </td>
-                    <td><p><b>Avengers: Doomsday</b></p></td>
-                    <td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
                       <p><b>2 seats</b></p>
                       <p>D4, D5</p>
                     </td>
-                    <td><p><b>Rp 72.000</b></p></td>
-                    <td><p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p></td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
                   </tr>
                   <tr>
-                    <td><p><b>CP-DNKMN9</b></p></td>
-                    <td>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
                       <p><b>Bruce</b></p>
                       <p>bruce@cinepop.net</p>
                     </td>
-                    <td><p><b>Avengers: Doomsday</b></p></td>
-                    <td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
                       <p><b>2 seats</b></p>
                       <p>D4, D5</p>
                     </td>
-                    <td><p><b>Rp 72.000</b></p></td>
-                    <td><p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p></td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
                   </tr>
                   <tr>
-                    <td><p><b>CP-DNKMN9</b></p></td>
-                    <td>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
                       <p><b>Bruce</b></p>
                       <p>bruce@cinepop.net</p>
                     </td>
-                    <td><p><b>Avengers: Doomsday</b></p></td>
-                    <td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
                       <p><b>2 seats</b></p>
                       <p>D4, D5</p>
                     </td>
-                    <td><p><b>Rp 72.000</b></p></td>
-                    <td><p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p></td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
+                      <p><b>Bruce</b></p>
+                      <p>bruce@cinepop.net</p>
+                    </td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
+                      <p><b>2 seats</b></p>
+                      <p>D4, D5</p>
+                    </td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="col-code">
+                      <p><b>CP-DNKMN9</b></p>
+                    </td>
+                    <td class="col-customer">
+                      <p><b>Bruce</b></p>
+                      <p>bruce@cinepop.net</p>
+                    </td>
+                    <td class="col-movname">
+                      <p><b>Avengers: Doomsday</b></p>
+                    </td>
+                    <td class="col-seats">
+                      <p><b>2 seats</b></p>
+                      <p>D4, D5</p>
+                    </td>
+                    <td class="col-total">
+                      <p><b>Rp 72.000</b></p>
+                    </td>
+                    <td class="col-status">
+                      <p><img src="../asset/img/checklist-green.svg" alt="">Confirmed</p>
+                    </td>
                   </tr>
                 </tbody>
               </table>

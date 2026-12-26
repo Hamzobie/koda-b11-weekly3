@@ -1,10 +1,13 @@
-main>.transaction{
+.transaction{
   display: flex;
   flex-direction: row;
   gap: 20px;
 }
-div.det-mov{
-  height: 20%;
+.transaction>div:first-child{
+  width: 90%;
+}
+.det-mov{
+  height: 2fr;
   padding: 22px;
   background-color: #DCD7C9;
   display: flex;
@@ -13,7 +16,7 @@ div.det-mov{
   gap: 18px;
   margin-bottom: 20px;
 }
-div.det-mov>div>div{
+.det-mov>div>div{
   display: flex;
   flex-direction: row;
   gap: 8px;
@@ -27,7 +30,6 @@ div.det-mov>div>div{
   display: flex;
   flex-direction: row;
 }
-
 .det-top>p{
   font-size: 11px;
   font-weight: 500;
@@ -39,8 +41,8 @@ div.det-mov>div>div{
   align-items: center;
   gap: 4px;
 }
-div.det-mov>img{
-  width: 10%;
+.det-mov>img{
+  height: 120px;
   border-radius: 10px;
 }
 .det-bot>p{
@@ -127,11 +129,11 @@ div.price-count{
   padding-bottom: 10px;
   justify-content: space-between;
 }
-div>.disc-price>p, div>.item-price>p{
+.disc-price>p, .item-price>p{
   color: #2C3639;
   font-weight: 500;
 }
-div>div>.promo-code{
+.promo-code{
   color: #2C3639;
   font-weight: 500;
   padding: 5px 10px;
@@ -160,7 +162,7 @@ div.sltd-seat>p{
   border-radius: 20px ;
   margin: 8px 0;
 }
-div>div>.disc-apply{
+.disc-apply{
   color: #3D5646;
 }
 .price-count>.disc-b{
@@ -172,7 +174,7 @@ div>div>.disc-apply{
   border-radius: 10px;
   margin: 8px 0;
 }
- main>.fix-banner{
+.fix-banner{
   display: grid;
   grid-template-columns: repeat(3, auto);
   align-items: center;
@@ -304,4 +306,15 @@ div>div.top-dashed{
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
+}
+.foot-msg{
+  font-size: 11px;
+  font-weight: 600;
+  color: #4E5B5B;
+}
+.foot-msg>p{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
 }

@@ -59,10 +59,7 @@ main>.ticket-count{
   width: fit-content;
   border-radius: 20px;
 }
-.ticket-crd>div{
-  padding: 0 16px;
-}
-.ticket-crd>div:nth-child(1){
+.ticket-code{
   background-color: #3F4E4F;
   border-radius: 20px 20px 0 0;
   color: #DCD7C9;
@@ -88,15 +85,19 @@ p.conf-banner{
 p.conf-banner>img{
   width: 11px;
 }
-.ticket-crd>div:nth-child(2)>p{
+.ticket-mov{
+  padding: 16px;
+}
+.ticket-mov>p{
   display: grid;
   color: #4E5B5B;
   font-size: 13px;
   grid-template-columns: repeat(2, max-content);
   gap: 4px;
   align-items: center;
+  padding: 4px 0;
 }
-.ticket-crd>div:nth-child(4){
+.ticket-info{
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -106,19 +107,19 @@ p.conf-banner>img{
   margin: 0 16px;
   border-top: 1px dashed #4E5B5B;
 }
-.ticket-crd>div:nth-child(4)>div:nth-child(1)>p{
+.ticket-info>div:nth-child(1)>p{
   color: #4E5B5B;
   font-size: 10px;
 }
-.ticket-crd>div:nth-child(4)>div:nth-child(2){
+.ticket-info>div:nth-child(2){
   display: grid;
   grid-template-columns: repeat(2, auto);
   gap: 4px;
 }
-.ticket-crd>div:nth-child(4)>div>button>img{
+.ticket-info>div>button>img{
   width: 14px;
 }
-.ticket-crd>div:nth-child(4)>div>button{
+.ticket-info>div>button{
   font-family: "Space Grotesk", sans-serif;
   padding: 8px;
   border-radius: 40px;
@@ -131,11 +132,11 @@ p.conf-banner>img{
   font-size: 13px;
   border: none;
 }
-.ticket-crd>div:nth-child(4)>div>button:nth-child(1){
+.ticket-info>div>button:nth-child(1){
   background-color: #C9C2B3;
   border: 1px solid #2C36392E;
 }
-.ticket-crd>div:nth-child(4)>div>button:nth-child(2){
+.ticket-info>div>button:nth-child(2){
   background-color: #8A4B3C;
   color: #DCD7C9;
 }
@@ -174,7 +175,7 @@ div.profile-col>a{
   padding: 10px;
   border-radius: 28px;
 }
-.ticket-pop>div:first-child{
+.pop-title{
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -198,7 +199,7 @@ div.profile-col>a{
   box-shadow: 1px 1px 4px 0;
   border-radius: 0 0 22px 22px;
 }
-.pop-receipt>div:first-child{
+div.pop-movttl{
   color: #DCD7C9;
   background-color: #3F4E4F;
   border-radius: 20px 20px 0 0;
@@ -207,7 +208,7 @@ div.profile-col>a{
   justify-content: space-between;
   align-items: center;
 }
-.pop-receipt>div:first-child>div:last-child>p{
+.pop-movttl>div:last-child>p{
   background-color: #D2DBD2;
   color: #3D5646;
   padding: 5px 10px;
@@ -233,7 +234,7 @@ div.profile-col>a{
   padding: 10px 20px;
   gap: 18px;
 }
-.ticket-pop>div:last-child>a{
+.pop-ticketbtn>a{
   padding: 12px 20px;
   border: 1px solid #20282A;
   color: #20282A;
@@ -241,9 +242,14 @@ div.profile-col>a{
   font-size: 14px;
   font-weight: 700;
 }
-.ticket-pop>div:last-child>a:first-child{
+.pop-ticketbtn>a:first-child{
   background-color: #C9C2B3;
 }
-.ticket-pop>div:last-child>a:last-child{
+.pop-ticketbtn>a:last-child{
   background-color: #A27B5C;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
 }

@@ -323,3 +323,29 @@ a.dark{
   padding: 10px;
   border-radius: 8px;
 }
+
+/* admin dashboard */
+.admin-cat>div:nth-child(2)>button>span{
+  color: #C1C4BC;
+  padding: 4px 8px;
+  background-color: #DCD7C924;
+  border-radius: 20px;
+  font-size: 12px;
+}
+.admin-cat>div:nth-child(2)>button{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.admin-cat>div:nth-child(2)>button>div{
+  display: flex;
+  flex-direction: row;
+  gap: 4px;
+}
+.admin-cat>div>button.sltd{
+  padding: 0 5px;
+  background-color: #A27B5C;
+  color: #20282A;
+  border-radius: 12px;
+}

@@ -86,7 +86,7 @@
 .category>div>img{
   width: 10px;
 }
-.movie-card>.pg{
+.pg{
   font-size: 11px;
   padding: 4px 10px;
   color: #2C3639;
@@ -97,7 +97,7 @@
   top: 10px;
   right: 10px;
 }
-.movie-card>.next{
+.next{
   font-size: 11px;
   background-color: #20282AD1;
   color: #DCD7C9;
@@ -107,18 +107,18 @@
   top: 370px;
   left: 20px;
 }
-.movie-card>.next>span{
+.next>span{
   display: flex;
   flex-direction: row;
   align-items: center;
   gap: 4px;
 }
-div.duration{
+.duration{
   display: flex;
   flex-direction: row;
   margin: 8px 0;
 }
-div.duration>p{
+.duration>p{
   font-size: 12px;
 }
 .movie-card>div{

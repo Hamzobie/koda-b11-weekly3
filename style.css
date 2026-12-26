@@ -16,7 +16,9 @@ body{
   margin: 0;
   background-color: #2C3639;
 }
-
+main{
+    margin: 2% 6%;
+}
 a{
   text-decoration: none;
   font-family: "Space Grotesk", sans-serif;

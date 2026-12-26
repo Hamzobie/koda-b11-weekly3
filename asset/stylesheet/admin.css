@@ -50,30 +50,34 @@
   justify-content: space-between;
   align-items: end;
 }
-.dash-title>div>div, .dash-title>div>div>p{
+.dash-subtitle, .dash-subtitle>button{
   display: flex;
   flex-direction: row;
   align-items: center;
   gap: 4px;
 }
-.dash-title>div>div>p>img{
+.dash-subtitle>button>img{
   width: 15px;
 }
-.dash-title>div>div>p{
+.dash-subtitle>button{
   margin-right: 8px;
   padding: 8px 14px;
   font-weight: 600;
 }
-.dash-title>div>div>p:first-child{
+.dash-subtitle>button:first-child{
+  background: none;
   background-color: #DCD7C914;
   border: 1px solid #DCD7C947;
   border-radius: 60px;
+  color: #DCD7C9;
 }
-.dash-title>div>div>p:last-child{
+.dash-subtitle>button:last-child{
+  background: none;
   background-color: #A27B5C;
   border: 1px solid #A27B5C;
   border-radius: 100px;
   color: #20282A;
+  
 }
 .dash-tc{
   display: flex;
@@ -119,19 +123,19 @@
   flex-direction: row;
   gap: 20px;
 }
-.upcoming>div:first-child{
+.up-title{
   width: 55%;
   padding: 22px;
   background-color: #DCD7C9;
   color: #2C3639;
   border-radius: 20px;
 }
-.upcoming>div:first-child>div{
+.up-title>div{
   display: flex;
   flex-direction: row;
   justify-content: space-between;
 }
-.upcoming>div:first-child>div>a{
+.up-title>div>a{
   color: #6F523A;
   display: grid;
   grid-template-columns: auto auto;
@@ -139,25 +143,26 @@
   gap: 4px;
   width: max-content;
 }
-.up-table{
+table{
   width: 100%;
   border-radius: 30px;
   margin-top: 20px;
   background-color: #dedede;
+  border-collapse: collapse;
 }
-.up-table>thead{
+thead{
   background-color:  #C9C2B3;  
   border-radius: 30px;
 }
-.up-table>thead>tr>th{
+thead>tr>th{
   text-align: left;
   padding: 12px;
   color: #4E5B5B;
 }
-.up-table>thead>tr>th:first-child{
+tr>th:first-child{
   border-radius: 20px 0 0 0 ;
 }
-.up-table>thead>tr>th:last-child{
+tr>th:last-child{
   border-radius: 0 20px 0 0;
 }
 td>progress{
@@ -170,21 +175,21 @@ td>progress{
   justify-content: center;
   gap: 4px;
 }
-.up-table>tbody>tr>td>img{
+.col-movie>img{
   width: 32px;
   border-radius: 10px;
 }
-.up-table>tbody>tr>td:first-child{
+.col-movie{
   display: flex;
   flex-direction: row;
   gap: 8px;
   margin-left: 10px;
 }
-.up-table>tbody>tr>td:first-child>div>p{
+.col-movie>div>p{
   font-size: 12px;
 }
-.up-table>tbody>tr>td{
-  padding: 10px 0;
+tr>td{
+  padding: 10px;
 }
 .top-mov{
   background-color: #DCD7C9;
@@ -240,54 +245,17 @@ td>progress{
 }
 .book-tab{
   width: 100%;
-  background-color: #dedede;
-  border-radius: 20px;
-  margin: 20px 0;
 }
-.book-tab>thead>tr>th{
-  background-color: #C9C2B3;
-  padding: 10px;
-  text-align: left;
-  color: #4E5B5B;
-}
-.book-tab>thead>tr>th:first-child{
-  border-radius: 20px 0 0 0;
-}
-.book-tab>thead>tr>th:last-child{
-  border-radius: 0 20px 0 0;
-}
-.book-tab>tbody>tr>td{
-  padding: 10px;
-}
-.book-tab>tbody>tr>td:last-child>p{
+.col-status>p{
   color: #3D5646;
   font-weight: 700;
   font-size: 12px;
   padding: 5px 10px;
   border-radius: 30px;
   background-color: #D2DBD2;
-}
-.admin-cat>div:nth-child(2)>button>span{
-  color: #C1C4BC;
-  padding: 4px 8px;
-  background-color: #DCD7C924;
-  border-radius: 20px;
-  font-size: 12px;
-}
-.admin-cat>div:nth-child(2)>button{
+  width: fit-content;
   display: flex;
   flex-direction: row;
   align-items: center;
-  justify-content: space-between;
-}
-.admin-cat>div:nth-child(2)>button>div{
-  display: flex;
-  flex-direction: row;
   gap: 4px;
-}
-.admin-cat>div>button.sltd{
-  padding: 0 5px;
-  background-color: #A27B5C;
-  color: #20282A;
-  border-radius: 12px;
 }
