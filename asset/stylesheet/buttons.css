@@ -325,27 +325,96 @@ a.dark{
 }
 
 /* admin dashboard */
-.admin-cat>div:nth-child(2)>button>span{
+
+.admin-catlist>button>span{
   color: #C1C4BC;
   padding: 4px 8px;
   background-color: #DCD7C924;
   border-radius: 20px;
   font-size: 12px;
 }
-.admin-cat>div:nth-child(2)>button{
+.admin-catlist>.sltd>span{
+  color: #2C3639;
+  background-color: #2C363929;
+}
+.admin-catlist>button{
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
 }
-.admin-cat>div:nth-child(2)>button>div{
+.admin-catlist>button>div{
   display: flex;
   flex-direction: row;
   gap: 4px;
 }
-.admin-cat>div>button.sltd{
+.admin-catlist>button>div>img{
+  width: 15px;
+}
+.admin-catlist>button{
+  height: 30px;
+  border: none;
+  background: none;
+  color: #DCD7C9;
+  text-align: left;
+  font-weight: 700;
+}
+.admin-catlist>button.sltd{
   padding: 0 5px;
   background-color: #A27B5C;
   color: #20282A;
   border-radius: 12px;
+}
+
+/* admin movies */
+.col-action>button{
+  padding: 8px 12px;
+  color: #2C3639;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #2C36392E;
+  border-radius: 30px;
+  background: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+.col-action>.btn-editmov{
+  background-color: #C9C2B3;
+}
+.col-action>.btn-hidemov{
+  background-color: #C9C2B3;
+}
+.col-action>.btn-deletemov{
+  color: #DCD7C9;
+  background-color: #8A4B3C;
+}
+
+.pagination{
+  display: grid;
+  grid-template-columns: repeat(7, fit-content);
+  width: fit-content;
+  gap: 10px;
+  margin-inline: auto;
+  margin-top: 20px;
+}
+.pagination>button{
+  padding: 11px 14px;
+  border: 1px solid #2C36392E;
+  border-radius: 50px;
+  background: #2C36390A;
+  font-weight: 600;
+  font-family: "Space Grotesk", sans-serif;
+}
+.pagination>.movie-current{
+  background-color: #A27B5C;
+}
+.pagination>button>img{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.prev-dis{
+  opacity: 0.6;
 }

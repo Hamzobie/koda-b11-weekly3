@@ -1,0 +1,61 @@
+/* Admin page */
+table{
+  width: 100%;
+  border-radius: 30px;
+  margin-top: 20px;
+  background-color: #dedede;
+  border-collapse: collapse;
+}
+thead{
+  background-color:  #C9C2B3;  
+  border-radius: 30px;
+}
+thead>tr>th{
+  text-align: left;
+  padding: 12px;
+  color: #4E5B5B;
+  width: fit-content;
+}
+tr>th:first-child{
+  border-radius: 20px 0 0 0 ;
+}
+tr>th:last-child{
+  border-radius: 0 20px 0 0;
+}
+td>progress{
+  width: 60%;
+}
+.up-table>tbody>tr>td:last-child{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+td.col-movie>img{
+  width: 40px;
+  border-radius: 10px;
+}
+td.col-movie{
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  
+}
+td.col-movie>div>p{
+  font-size: 12px;
+}
+tr>td{
+  padding: 10px;
+}
+
+th.col-action{
+  width: 30%;
+}
+td.col-action{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 80%;
+}

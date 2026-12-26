@@ -1,0 +1,68 @@
+/* admin-movies */
+.genre-tag{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.genre-tag>p{
+  padding: 6px 10px;
+  color: #2C3639;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #2C363929;
+}
+.tag-scifi{
+ background-color: #D2DBD2;
+}
+.tag-thriller, .tag-more{
+  background-color: #CFC6B6;
+}
+.tag-adventure{
+  background-color: #D8DDD7;
+}
+.tag-animation{
+  background-color: #E7D7CF;
+}
+.tag-horor{
+  background-color: #B9C2BC;
+}
+.tag-action{
+  background-color: #D9C8B5;
+}
+.tag-comedy{
+  background-color:#E9E5DC;
+}
+.tag-romance{
+  background-color: #C4A184;
+}
+.tag-drama{
+  background-color: #C9C2B3;
+}
+.tag-crime{
+  background-color: #B9C2BC;
+}
+
+.col-showtimes>p{
+  padding: 6px 10px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  width: fit-content;
+  margin-inline: auto;
+}
+.col-showtimes>.tag-noshow{
+  color: #4E5B5B;
+  background-color: #2C36391A;
+}
+.col-showtimes>.tag-show{
+  color: #6F523A;
+  background-color: #D9C8B5;
+}
+
+/*  */

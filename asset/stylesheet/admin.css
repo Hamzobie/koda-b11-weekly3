@@ -33,14 +33,6 @@
   margin-top: 10px;
   border-top: 1px dashed #9DA5A0;
 }
-.admin-cat>div:nth-child(2)>button{
-  height: 30px;
-  border: none;
-  background: none;
-  color: #DCD7C9;
-  text-align: left;
-  font-weight: 700;
-}
 .admin-info{
   width: 80%;
 }
@@ -64,14 +56,14 @@
   padding: 8px 14px;
   font-weight: 600;
 }
-.dash-subtitle>button:first-child{
+.dash-subtitle>.btn-transparant{
   background: none;
   background-color: #DCD7C914;
   border: 1px solid #DCD7C947;
   border-radius: 60px;
   color: #DCD7C9;
 }
-.dash-subtitle>button:last-child{
+.dash-subtitle>.btn-brown{
   background: none;
   background-color: #A27B5C;
   border: 1px solid #A27B5C;
@@ -143,54 +135,6 @@
   gap: 4px;
   width: max-content;
 }
-table{
-  width: 100%;
-  border-radius: 30px;
-  margin-top: 20px;
-  background-color: #dedede;
-  border-collapse: collapse;
-}
-thead{
-  background-color:  #C9C2B3;  
-  border-radius: 30px;
-}
-thead>tr>th{
-  text-align: left;
-  padding: 12px;
-  color: #4E5B5B;
-}
-tr>th:first-child{
-  border-radius: 20px 0 0 0 ;
-}
-tr>th:last-child{
-  border-radius: 0 20px 0 0;
-}
-td>progress{
-  width: 60%;
-}
-.up-table>tbody>tr>td:last-child{
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-}
-.col-movie>img{
-  width: 32px;
-  border-radius: 10px;
-}
-.col-movie{
-  display: flex;
-  flex-direction: row;
-  gap: 8px;
-  margin-left: 10px;
-}
-.col-movie>div>p{
-  font-size: 12px;
-}
-tr>td{
-  padding: 10px;
-}
 .top-mov{
   background-color: #DCD7C9;
   padding: 22px;
@@ -258,4 +202,8 @@ tr>td{
   flex-direction: row;
   align-items: center;
   gap: 4px;
+}
+.admin-allmov>.up-title{
+  width: 100%;
+  margin: 20px 0;
 }

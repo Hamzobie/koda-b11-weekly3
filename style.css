@@ -11,6 +11,8 @@
 @import url(asset/stylesheet/my-ticket.css);
 @import url(asset/stylesheet/user.css);
 @import url(asset/stylesheet/admin.css);
+@import url(asset/stylesheet/all-tag.css);
+@import url(asset/stylesheet/table.css);
 
 body{
   margin: 0;
@@ -33,6 +35,10 @@ p{
 }
 th{
   font-family: "Space Grotesk", sans-serif;
+}
+button{
+  background: none;
+  border: none;
 }
 
 /* font
