@@ -101,3 +101,22 @@
   font-size: 12px;
   font-weight: 700;
 }
+
+/* admin : promos */
+.tag-paused{
+  padding: 4px 10px;
+  background-color: #2C36391A;
+  border-radius: 30px;
+  width: fit-content;
+  font-size: 12px;
+  font-weight: 700;
+}
+.tag-active{
+  padding: 4px 10px;
+  border-radius: 30px;
+  width: fit-content;
+  font-size: 12px;
+  font-weight: 700;
+  background-color: #D2DBD2;
+  color: #3D5646;
+}

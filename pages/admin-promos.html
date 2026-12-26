@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page : Promos</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <nav>
+      <div>
+        <div class="nav-icon">
+          <img src="../asset/img/logo.svg" alt="Logo Cinepop" class="icon">
+          <p>Cine<span>Pop</span></p>
+        </div>
+        <div class="nav-menu">
+          <div >
+            <a href="../pages/homepage.html"><img src="../asset/img/logo-gold.svg" alt="film">Now Showing</a>
+          </div>
+          <div>
+            <a href="../pages/browse-movies.html"><img src="../asset/img/search.svg" alt="search">Search movies</a>
+          </div>
+          <div class="choosed">
+            <a href="login.html"><img src="../asset/img/admin-brown.svg" alt="log in">Admin panel</a>
+          </div>
+          <div class="profile-btn">
+            <a href="register.html">
+              <p>A</p>
+              <div>
+                <p>Administrator</p>
+                <p class="btm">admin</p>
+              </div>
+              <img src="../asset/img/collapse-down.svg" alt="collapse">
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="admin">
+        <div class="admin-cat">
+          <div>
+            <p>BOX OFFICE</p>
+            <h3>CinePop</h3>
+          </div>
+          <div class="admin-catlist">
+            <button ><div><img src="../asset/img/admin-light.svg" alt="">Dashboard</div></button>
+            <button ><div><img src="../asset/img/logo-light.svg" alt="">Movies</div> <span>51</span></button>
+            <button ><div><img src="../asset/img/four-square-light.svg" alt="">Categories</div><span>10</span></button>
+            <button><div><img src="../asset/img/tv-light.svg" alt="">Studio</div><span>2</span></button>
+            <button><div><img src="../asset/img/calendar-light.svg" alt="">Schedules</div><span>42</span></button>
+            <button class="sltd"><div><img src="../asset/img/discount-dark.svg" alt="">Promos</div><span>3</span></button>
+            <button><div><img src="../asset/img/promo.svg" alt="">Bookigns</div><span>4</span></button>
+            <button><div><img src="../asset/img/user.svg" alt="">Users</div><span>2</span></button>
+          </div>
+          <div>
+            <p><img src="../asset/img/shield-light.svg" alt="">signed in as admin</p>
+          </div>
+        </div>
+        <div class="admin-info">
+          <div class="dash-title">
+            <h1>Promos</h1>
+            <div>
+              <p>Create discount codes, cap their value, and control when they can be redeemed.</p>
+              <div class="dash-subtitle">
+                <button class="btn-brown"><img src="../asset/img/plus-dark.svg" alt="icon">Add promo</button>
+              </div>
+            </div>
+          </div>
+          <div class="admin-allmov">
+            <div class="up-title">
+              <h3>All promos</h3>
+              <div>
+                <p>3 codes configured</p>
+              </div>
+              <div>
+                <table class="up-table">
+                  <thead>
+                    <tr>
+                      <th>PROMO</th>
+                      <th>DISCOUNT</th>
+                      <th>VALIDITY</th>
+                      <th>USAGE</th>
+                      <th>ACTIONS</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="col-promo">
+                        <div>
+                          <h4>FLASH20</h4>
+                          <p class="tag-paused">Paused</p>
+                        </div>
+                        <p>20% off any order, no minimum. <br>Currently paused</p>
+                      </td>
+                      <td class="col-discount">
+                        <h4>20% off</h4>
+                        <p>Max Rp 25.000</p>
+                      </td>
+                      <td class="col-validity">
+                        <h4>Until Thu, 7 Jan 2027</h4>
+                        <p>Already started</p>
+                      </td>
+                      <td class="col-usage">
+                        <h4>0 used</h4>
+                        <p>No usage limit</p>
+                      </td>
+                      <td class="col-action">
+                        <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                        <button class="btn-editmov"><img src="../asset/img/play-dark.svg" alt="icon">Activate</button>
+                        <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="col-promo">
+                        <div>
+                          <h4>HEMAT15</h4>
+                          <p class="tag-active">Active</p>
+                        </div>
+                        <p>Rp 15.000 off orders over Rp 80.000</p>
+                      </td>
+                      <td class="col-discount">
+                        <h4>Rp 15.000 off</h4>
+                        <p>Min. Rp 80.000</p>
+                      </td>
+                      <td class="col-validity">
+                        <h4>Until Thu, 31 Dec 2026</h4>
+                        <p>Starts Thu, 17 Dec 2026</p>
+                      </td>
+                      <td class="col-usage">
+                        <h4>0 used</h4>
+                        <p>Limit 50</p>
+                      </td>
+                      <td class="col-action">
+                        <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                        <button class="btn-editmov"><img src="../asset/img/play-dark.svg" alt="icon">Activate</button>
+                        <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                      </td>
+                    </tr> 
+                    <tr>
+                      <td class="col-promo">
+                        <div>
+                          <h4>POPCORN10</h4>
+                          <p class="tag-active">Active</p>
+                        </div>
+                        <p>10% off any booking, up to Rp 20.000</p>
+                      </td>
+                      <td class="col-discount">
+                        <h4>10% off</h4>
+                        <p>Max Rp 20.000 · Min. Rp 50.000</p>
+                      </td>
+                      <td class="col-validity">
+                        <h4>Until Sat, 16 Jan 2027</h4>
+                        <p>Starts Thu, 17 Dec 2026</p>
+                      </td>
+                      <td class="col-usage">
+                        <h4>2 used</h4>
+                        <p>Limit 100</p>
+                      </td>
+                      <td class="col-action">
+                        <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                        <button class="btn-editmov"><img src="../asset/img/play-dark.svg" alt="icon">Activate</button>
+                        <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                      </td>
+                    </tr> 
+                  </tbody>                
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <div>
+          <div class="foot-icon">
+            <img src="../asset/img/logo.svg" alt="Logo Cinepop">
+            <p>Cine<span>Pop</span></p>
+          </div>
+          <div class="foot-msg">
+            <p>Pick tonight's movie, choose your seat, and walk in
+              with a ticket already in your pocket.</p>
+          </div>
+        </div>
+        <div class="foot-menu">
+          <div>
+            <p><span>Explore</span></p>
+            <p>Now Showing</p>
+            <p>Browse all movies</p>
+            <p>Log in</p>
+            <p>Sign up</p>
+          </div>
+          <div>
+            <p><span>Box Office</span></p>
+            <p>Admin panel</p>
+            <p>Schedule</p>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p>© 2026 CinePop.</p>
+    </footer>
+  </body>
+</html>

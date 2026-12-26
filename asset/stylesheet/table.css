@@ -10,6 +10,9 @@ thead{
   background-color:  #C9C2B3;  
   border-radius: 30px;
 }
+td>p{
+  font-size: 12px;
+}
 thead>tr>th{
   text-align: left;
   padding: 12px;
@@ -75,4 +78,10 @@ tr>td{
   color: #4E5B5B;
   font-size: 12px;
   width: fit-content;
+}
+.col-promo>div{
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  width: fit-content;
+  gap: 4px;
 }
