@@ -1,7 +1,7 @@
 /* Admin page */
 table{
   width: 100%;
-  border-radius: 30px;
+  border-radius: 20px;
   margin-top: 20px;
   background-color: #dedede;
   border-collapse: collapse;
@@ -32,15 +32,14 @@ td>progress{
   justify-content: center;
   gap: 4px;
 }
-td.col-movie>img{
-  width: 40px;
+td.col-movie>div>img{
+  width: 50px;
   border-radius: 10px;
 }
-td.col-movie{
+td.col-movie>div{
   display: flex;
   flex-direction: row;
   gap: 8px;
-  
 }
 td.col-movie>div>p{
   font-size: 12px;
@@ -49,13 +48,24 @@ tr>td{
   padding: 10px;
 }
 
-th.col-action{
-  width: 30%;
-}
 td.col-action{
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   gap: 8px;
-  width: 80%;
+  width: 60%;
+}
+
+/* admin : studios */
+.col-studio{
+  padding-left: 20px;
+  width: 30%;
+}
+.col-studio>h4{
+  width: fit-content;
+}
+.col-studio>p{
+  color: #4E5B5B;
+  font-size: 12px;
+  width: fit-content;
 }

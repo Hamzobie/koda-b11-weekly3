@@ -16,6 +16,7 @@
   align-items: center;
   gap: 4px;
   border: 1px solid #2C363929;
+  margin-left: 10px;
 }
 .tag-scifi{
  background-color: #D2DBD2;
@@ -47,6 +48,31 @@
 .tag-crime{
   background-color: #B9C2BC;
 }
+.tag-visible{
+  background-color: #D2DBD2;
+  color: #3D5646;
+  padding: 5px 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-radius: 40px;
+  font-size: 13px;
+  font-weight: 600;
+  gap: 4px;
+}
+.col-status>p{
+  color: #3D5646;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 30px;
+  background-color: #D2DBD2;
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
 
 .col-showtimes>p{
   padding: 6px 10px;
@@ -65,4 +91,13 @@
   background-color: #D9C8B5;
 }
 
-/*  */
+/* admin : studios */
+.capacity-tag>p{
+  padding: 4px 10px;
+  background-color: #D9C8B5;
+  border-radius: 40px;
+  width: fit-content;
+  margin-inline: auto ;
+  font-size: 12px;
+  font-weight: 700;
+}

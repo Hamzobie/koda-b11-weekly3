@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page : Studios</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <nav>
+      <div>
+        <div class="nav-icon">
+          <img src="../asset/img/logo.svg" alt="Logo Cinepop" class="icon">
+          <p>Cine<span>Pop</span></p>
+        </div>
+        <div class="nav-menu">
+          <div >
+            <a href="../pages/homepage.html"><img src="../asset/img/logo-gold.svg" alt="film">Now Showing</a>
+          </div>
+          <div>
+            <a href="../pages/browse-movies.html"><img src="../asset/img/search.svg" alt="search">Search movies</a>
+          </div>
+          <div class="choosed">
+            <a href="login.html"><img src="../asset/img/admin-brown.svg" alt="log in">Admin panel</a>
+          </div>
+          <div class="profile-btn">
+            <a href="register.html">
+              <p>A</p>
+              <div>
+                <p>Administrator</p>
+                <p class="btm">admin</p>
+              </div>
+              <img src="../asset/img/collapse-down.svg" alt="collapse">
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="admin">
+        <div class="admin-cat">
+          <div>
+            <p>BOX OFFICE</p>
+            <h3>CinePop</h3>
+          </div>
+          <div class="admin-catlist">
+            <button ><div><img src="../asset/img/admin-light.svg" alt="">Dashboard</div></button>
+            <button ><div><img src="../asset/img/logo-light.svg" alt="">Movies</div> <span>51</span></button>
+            <button class="sltd"><div><img src="../asset/img/four-square.svg" alt="">Categories</div><span>10</span></button>
+            <button><div><img src="../asset/img/tv-light.svg" alt="">Studio</div><span>2</span></button>
+            <button><div><img src="../asset/img/calendar-light.svg" alt="">Schedules</div><span>42</span></button>
+            <button><div><img src="../asset/img/discount.svg" alt="">Promos</div><span>3</span></button>
+            <button><div><img src="../asset/img/promo.svg" alt="">Bookigns</div><span>4</span></button>
+            <button><div><img src="../asset/img/user.svg" alt="">Users</div><span>2</span></button>
+          </div>
+          <div>
+            <p><img src="../asset/img/shield-light.svg" alt="">signed in as admin</p>
+          </div>
+        </div>
+        <div class="admin-info">
+          <div class="dash-title">
+            <h1>Studios</h1>
+            <div>
+              <p>Set up screens and their seat layouts. Customers pick seats from these maps.</p>
+              <div class="dash-subtitle">
+                <button class="btn-brown"><img src="../asset/img/plus-dark.svg" alt="icon">Add Studio</button>
+              </div>
+            </div>
+          </div>
+          <div class="admin-allmov">
+            <div class="up-title">
+              <h3>All Studios</h3>
+              <div>
+                <p>2 screens configured</p>
+              </div>
+              <div>
+                <table class="up-table">
+                  <thead>
+                    <tr>
+                      <th>MOVIE</th>
+                      <th>CATEGORIES</th>
+                      <th>SHOWTIMES</th>
+                      <th class="col-action">ACTION</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="col-studio">
+                        <h4>Studio 1 - Popcorn Hall</h4>
+                        <p>8 rows x 12 seats · aisle after seat 6</p>
+                      </td>
+                      <td class="col-capacity">
+                        <div class="capacity-tag">
+                          <p>96 seats</p>
+                        </div>
+                      </td>
+                      <td class="col-showtimes">
+                        <p class="tag-show">22 upcoming</p>
+                      </td>
+                      <td class="col-action">
+                        <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                        <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td class="col-studio">
+                        <h4>Studio 2 - Velvet Room</h4>
+                        <p>6 rows x 10 seats · aisle after seat 5</p>
+                      </td>
+                      <td class="col-capacity">
+                        <div class="capacity-tag">
+                          <p>60 seats</p>
+                        </div>
+                      </td>
+                      <td class="col-showtimes">
+                        <p class="tag-show">16 upcoming</p>
+                      </td>
+                      <td class="col-action">
+                        <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                        <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                      </td>
+                    </tr>  
+                  </tbody>                
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div>
+        <div>
+          <div class="foot-icon">
+            <img src="../asset/img/logo.svg" alt="Logo Cinepop">
+            <p>Cine<span>Pop</span></p>
+          </div>
+          <div class="foot-msg">
+            <p>Pick tonight's movie, choose your seat, and walk in
+              with a ticket already in your pocket.</p>
+          </div>
+        </div>
+        <div class="foot-menu">
+          <div>
+            <p><span>Explore</span></p>
+            <p>Now Showing</p>
+            <p>Browse all movies</p>
+            <p>Log in</p>
+            <p>Sign up</p>
+          </div>
+          <div>
+            <p><span>Box Office</span></p>
+            <p>Admin panel</p>
+            <p>Schedule</p>
+          </div>
+        </div>
+      </div>
+      <hr>
+      <p>© 2026 CinePop.</p>
+    </footer>
+  </body>
+</html>
