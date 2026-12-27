@@ -120,3 +120,29 @@
   background-color: #D2DBD2;
   color: #3D5646;
 }
+
+/* admin users */
+.tag-admin{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 30px;
+  width: fit-content;
+  font-size: 12px;
+  font-weight: 700;
+  color: #DCD7C9;
+  background-color: #3F4E4F;
+}
+.tag-customer{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 30px;
+  width: fit-content;
+  font-size: 12px;
+  font-weight: 700;
+  color: #6F523A;
+  background-color: #D9C8B5;
+}
