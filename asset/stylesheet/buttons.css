@@ -144,6 +144,15 @@
 }
 
 /* seat select */
+.seat-desc>button{
+  width: 17px;
+  height: 17px;
+  background: none;
+  border: none;
+  border-radius: 5px 5px 3px 3px;
+  margin-left: 7px;
+  border: 1px solid #DCD7C959;
+}
 .seat-chs{
   padding: 30px;
   background-color: #20282A;
@@ -168,22 +177,28 @@
   grid-template-rows: repeat(6, auto);
   gap: 5px;
 }
-.seat>div>button, .seat>div>a>button{
+.seat-l>button, 
+.seat-l>a>button, 
+.seat-r>button{
   width: 32px;
   height: 32px;
+  border-radius: 9px 9px 5px 5px;
   background: none;
   border: none;
+}
+
+button.avail, a>button.avail{
+  
   background-color: #3F4E4F;
-  border-radius: 9px 9px 5px 5px;
   border: 1px solid #DCD7C959;
   color: #9DA5A0;
 }
-div>button.selected{
+button.selected{
   border: none;
   background-color: #A27B5C;
   color: #20282A;
 }
-div>button.taken{
+button.taken{
   color: #DCD7C933;
   background-color: transparent;
   border: 1px dashed #DCD7C933;
@@ -226,16 +241,7 @@ div>button.taken{
 .price-count>button>img{
   height: 16px;
 }
-.seat-desc>button{
-  width: 17px;
-  height: 17px;
-  background: none;
-  border: none;
-  background-color: #3F4E4F;
-  border-radius: 5px 5px 3px 3px;
-  margin-left: 7px;
-  border: 1px solid #DCD7C959;
-}
+
 .det-mov>a{
   padding: 8px 14px;
   border-radius: 30px;

@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CinePop : Homepage</title>
+  <title>CinePop : Select Seat</title>
   <link rel="stylesheet" href="../style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,11 +63,11 @@
         </div>
         <div class="seat-chs">
           <div class="seat-desc">
-            <button> </button>
+            <button class="avail"> </button>
             <p>Available</p>
             <button class="selected"> </button>
             <p>Selected</p>
-            <button class="taken"></button>
+            <button class="taken">x</button>
             <p>Taken</p>
             <img src="../asset/img/four-square-light.svg" alt="four-square">
             <p>Max 8 Seat</p>
@@ -76,73 +76,73 @@
           <div class="seat">
             <div class="seat-l">
               <p>A</p>
-              <button>1</button>
-              <button>2</button>
-              <button>3</button>
-              <button>4</button>
+              <button class="avail">1</button>
+              <button class="avail">2</button>
+              <button class="avail">3</button>
+              <button class="avail">4</button>
               <button class="taken">x</button>
               <p>B</p>
-              <button>1</button>
-              <button>2</button>
-              <button>3</button>
-              <button>4</button>
-              <button>5</button>
+              <button class="avail">1</button>
+              <button class="avail">2</button>
+              <button class="avail">3</button>
+              <button class="avail">4</button>
+              <button class="avail">5</button>
               <p>C</p>
-              <button>1</button>
-              <button>2</button>
-              <button>3</button>
-              <button>4</button>
-              <button>5</button>
+              <button class="avail">1</button>
+              <button class="avail">2</button>
+              <button class="avail">3</button>
+              <button class="avail">4</button>
+              <button class="avail">5</button>
               <p>D</p>
-              <button>1</button>
-              <button>2</button>
-              <button>3</button>
-              <a href="select-1seat.html"><button>4</button></a>
-              <button>5</button>
+              <button class="avail">1</button>
+              <button class="avail">2</button>
+              <button class="avail">3</button>
+              <a href="select-1seat.html"><button class="avail">4</button></a>
+              <button class="avail">5</button>
               <p>E</p>
-              <button>1</button>
-              <button>2</button>
-              <button>3</button>
-              <button>4</button>
-              <button>5</button>
+              <button class="avail">1</button>
+              <button class="avail">2</button>
+              <button class="avail">3</button>
+              <button class="avail">4</button>
+              <button class="avail">5</button>
               <p>F</p>
-              <button>1</button>
-              <button>2</button>
-              <button>3</button>
-              <button>4</button>
-              <button>5</button>
+              <button class="avail">1</button>
+              <button class="avail">2</button>
+              <button class="avail">3</button>
+              <button class="avail">4</button>
+              <button class="avail">5</button>
             </div>
             <div class="seat-r">
               <button class="taken">x</button>
-              <button>7</button>
-              <button>8</button>
-              <button>9</button>
-              <button>10</button>
-              <button>6</button>
-              <button>7</button>
-              <button>8</button>
-              <button>9</button>
-              <button>10</button>
-              <button>6</button>
-              <button>7</button>
-              <button>8</button>
-              <button>9</button>
-              <button>10</button>
-              <button>6</button>
-              <button>7</button>
-              <button>8</button>
-              <button>9</button>
-              <button>10</button>
-              <button>6</button>
-              <button>7</button>
-              <button>8</button>
-              <button>9</button>
-              <button>10</button>
-              <button>6</button>
-              <button>7</button>
-              <button>8</button>
-              <button>9</button>
-              <button>10</button>
+              <button class="avail">7</button>
+              <button class="avail">8</button>
+              <button class="avail">9</button>
+              <button class="avail">10</button>
+              <button class="avail">6</button>
+              <button class="avail">7</button>
+              <button class="avail">8</button>
+              <button class="avail">9</button>
+              <button class="avail">10</button>
+              <button class="avail">6</button>
+              <button class="avail">7</button>
+              <button class="avail">8</button>
+              <button class="avail">9</button>
+              <button class="avail">10</button>
+              <button class="avail">6</button>
+              <button class="avail">7</button>
+              <button class="avail">8</button>
+              <button class="avail">9</button>
+              <button class="avail">10</button>
+              <button class="avail">6</button>
+              <button class="avail">7</button>
+              <button class="avail">8</button>
+              <button class="avail">9</button>
+              <button class="avail">10</button>
+              <button class="avail">6</button>
+              <button class="avail">7</button>
+              <button class="avail">8</button>
+              <button class="avail">9</button>
+              <button class="avail">10</button>
             </div>
           </div>
           <div>
@@ -211,5 +211,8 @@
     <hr>
     <p>© 2026 CinePop.</p>
   </footer>
+  <script>
+    console.log(document.querySelectorAll(".seat-l"))
+  </script>
 </body>
 </html>
