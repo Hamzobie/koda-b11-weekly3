@@ -1,0 +1,12 @@
+.pop-up{
+  position: fixed;
+  z-index: 1;
+  background-color: #DCD7C9;
+  padding: 22px;
+  margin: 30px 20%;
+  border-radius: 20px;
+}
+.form-addmov>div{
+  display: flex;
+  flex-direction: column;
+}

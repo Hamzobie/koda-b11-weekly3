@@ -7,10 +7,11 @@ div>form>label {
   margin-top: 20px;
 }
 
-div>form>input,
-div>form>div>input {
+div>form>input, 
+div>form>div>input,
+form>div>div>input {
   font-family: "Space Grotesk", sans-serif;
-  height: 30px;
+  height: 28px;
   color: #6F7B79;
   border: 1px solid #2C363938;
   border-radius: 10px;

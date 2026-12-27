@@ -14,6 +14,7 @@
 @import url(asset/stylesheet/all-tag.css);
 @import url(asset/stylesheet/table.css);
 @import url(asset/stylesheet/form.css);
+@import url(asset/stylesheet/pop-up.css);
 
 body{
   margin: 0;

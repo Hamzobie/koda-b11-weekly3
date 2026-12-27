@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page : Movies</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="pop-up">
+      <h2><img src="../asset/img/logo.svg" alt="icon">Add movie</h2>
+      <form action="">
+        <div class="form-addmov">
+          <div>
+            <label for="addmov-ttl">Title</label>
+            <input id="addmov-ttl" type="text" placeholder="e.g. Midnight at Studio 9">
+          </div>
+          <div class="addmov-syn">
+            <label for="addmov-syn">Synopsis</label>
+            <textarea name="synopsis" id="addmov-syn"></textarea>
+            <p>Max 600 characters.</p>
+          </div>
+          <div class="addmov-intorow">
+            <div>
+              <label for="">Duration (minutes)</label>
+              <input type="text">
+            </div>
+            <div>
+              <label for="">Age rating</label>
+              <input type="text">
+            </div>
+          </div>
+          <div>
+            <label for="">Categories</label>
+            <div class="addmov-cat">
+              <input type="checkbox" id="addmov-action"><label for="">Action</label>
+              <input type="checkbox" id="addmov-comedy"><label for="">Comedy</label>
+              <input type="checkbox" id="addmov-scifi"><label for="">Sci-fi</label>
+              <input type="checkbox" id="addmov-drama"><label for="">Drama</label>
+              <input type="checkbox" id="addmov-horor"><label for="">Horor</label>
+              <input type="checkbox" id="addmov-anim"><label for="">Animation</label>
+              <input type="checkbox" id="addmov-adven"><label for="">Adventure</label>
+              <input type="checkbox" id="addmov-rom"><label for="">Romance</label>
+              <input type="checkbox" id="addmov-thril"><label for="">Thriller</label>
+              <input type="checkbox" id="addmov-crime"><label for="">Crime</label>
+            </div>
+          </div>
+          <div>
+            <label for=""></label>
+            <div>
+              <button></button>
+              <button></button>
+            </div>
+          </div>
+        </div>
+        <div class="form-btn">
+
+        </div>
+      </form>
+    </div>
+    <div class="hitamkan">
+      <nav>
+        <div>
+          <div class="nav-icon">
+            <img src="../asset/img/logo.svg" alt="Logo Cinepop" class="icon">
+            <p>Cine<span>Pop</span></p>
+          </div>
+          <div class="nav-menu">
+            <div >
+              <a href="../pages/homepage.html"><img src="../asset/img/logo-gold.svg" alt="film">Now Showing</a>
+            </div>
+            <div>
+              <a href="../pages/browse-movies.html"><img src="../asset/img/search.svg" alt="search">Search movies</a>
+            </div>
+            <div class="choosed">
+              <a href="login.html"><img src="../asset/img/admin-brown.svg" alt="log in">Admin panel</a>
+            </div>
+            <div class="profile-btn">
+              <a href="register.html">
+                <p>A</p>
+                <div>
+                  <p>Administrator</p>
+                  <p class="btm">admin</p>
+                </div>
+                <img src="../asset/img/collapse-down.svg" alt="collapse">
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <main>
+        <div class="admin">
+          <div class="admin-cat">
+            <div>
+              <p>BOX OFFICE</p>
+              <h3>CinePop</h3>
+            </div>
+            <div class="admin-catlist">
+              <button ><div><img src="../asset/img/admin-light.svg" alt="">Dashboard</div></button>
+              <button class="sltd"><div><img src="../asset/img/logo.svg" alt="">Movies</div> <span>51</span></button>
+              <button><div><img src="../asset/img/four-square-light.svg" alt="">Categories</div><span>10</span></button>
+              <button><div><img src="../asset/img/tv-light.svg" alt="">Studio</div><span>2</span></button>
+              <button><div><img src="../asset/img/calendar-light.svg" alt="">Schedules</div><span>42</span></button>
+              <button><div><img src="../asset/img/discount.svg" alt="">Promos</div><span>3</span></button>
+              <button><div><img src="../asset/img/promo.svg" alt="">Bookigns</div><span>4</span></button>
+              <button><div><img src="../asset/img/user.svg" alt="">Users</div><span>2</span></button>
+            </div>
+            <div>
+              <p><img src="../asset/img/shield-light.svg" alt="">signed in as admin</p>
+            </div>
+          </div>
+          <div class="admin-info">
+            <div class="dash-title">
+              <h1>Movies</h1>
+              <div>
+                <p>Add films to the marquee, edit their details, or hide them from customers.</p>
+                <div class="dash-subtitle">
+                  <button class="btn-brown"><img src="../asset/img/plus-dark.svg" alt="icon">Add movie</button>
+                </div>
+              </div>
+            </div>
+            <div class="admin-allmov">
+              <div class="up-title">
+                <h3>Upcoming showtimes</h3>
+                <div>
+                  <p>The next screenings on the calendar</p>
+                </div>
+                <div>
+                  <table class="up-table">
+                    <thead>
+                      <tr>
+                        <th>MOVIE</th>
+                        <th>CATEGORIES</th>
+                        <th>SHOWTIMES</th>
+                        <th class="col-action">ACTION</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="col-movie">
+                          <div>
+                            <img src="../asset/img/hope.jpg" alt="poster">
+                            <div>
+                              <h4>Hope</h4>
+                              <p>R · 2h 37m</p>
+                              <p class="tag-visible"><img src="../asset/img/eye-green.svg" alt="icon">Visible</p>
+                            </div>
+                          </div>
+                        </td>
+                        <td class="col-categories">
+                          <div class="genre-tag">
+                            <p class="tag-scifi"><img src="../asset/img/scifi.svg" alt="icon">Sci-fi</p>
+                            <p class="tag-thriller"><img src="../asset/img/thriller-dark.svg" alt="icon">Thriller</p>
+                            <p class="tag-more">+1</p>
+                          </div>
+                        </td>
+                        <td class="col-showtimes">
+                          <p class="tag-noshow">No showtimes</p>
+                        </td>
+                        <td class="col-action">
+                          <button class="btn-viewpagemov"><img src="../asset/img/view-page-dark.svg" alt="icon">View Page</button>
+                          <button class="btn-editmov"><img src="../asset/img/edit-dark.svg" alt="icon">Edit</button>
+                          <button class="btn-hidemov"><img src="../asset/img/hide-dark.svg" alt="icon">Hide</button>
+                          <button class="btn-deletemov"><img src="../asset/img/trash-light.svg" alt="icon">Delete</button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="pagination">
+                  <button class="prev-dis"><img src="../asset/img/backicon-dark.svg" alt="icon"></button>
+                  <button class="movie-current">1</button>
+                  <button>2</button>
+                  <button>3</button>
+                  <button>4</button>
+                  <button>5</button>
+                  <button><img src="../asset/img/go-black.svg" alt="icon"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer>
+        <div>
+          <div>
+            <div class="foot-icon">
+              <img src="../asset/img/logo.svg" alt="Logo Cinepop">
+              <p>Cine<span>Pop</span></p>
+            </div>
+            <div class="foot-msg">
+              <p>Pick tonight's movie, choose your seat, and walk in
+                with a ticket already in your pocket.</p>
+            </div>
+          </div>
+          <div class="foot-menu">
+            <div>
+              <p><span>Explore</span></p>
+              <p>Now Showing</p>
+              <p>Browse all movies</p>
+              <p>Log in</p>
+              <p>Sign up</p>
+            </div>
+            <div>
+              <p><span>Box Office</span></p>
+              <p>Admin panel</p>
+              <p>Schedule</p>
+            </div>
+          </div>
+        </div>
+        <hr>
+        <p>© 2026 CinePop.</p>
+      </footer>
+    </div>
+  </body>
+</html>
