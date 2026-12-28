@@ -120,3 +120,19 @@ form>div>select {
   width: fit-content;
   border-radius: 30px;
 }
+
+@media (width < 768px) {
+  div>form>label{
+    font-size: 11px;
+  }
+  div>form>input{
+    height: 16px;
+    font-size: 10px;
+  }
+  .aside>div>form>button{
+    height: 30px;
+    font-size: 12px;
+    width: 60%;
+    margin-inline: auto;
+  }
+}

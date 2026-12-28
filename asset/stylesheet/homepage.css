@@ -158,3 +158,12 @@
   display: grid;
   grid-template-columns: repeat(4, auto);
 }
+
+@media (width <= 768px) {
+  .hero>.welcome>p{
+    font-size: 10px;
+  }
+  .container{
+    visibility: hidden;
+  }
+}

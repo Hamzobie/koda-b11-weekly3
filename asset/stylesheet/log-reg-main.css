@@ -25,39 +25,39 @@ main>.lr{
 .card{
     display: flex;
     flex-direction: row;
-    margin: 20px 0px;
+    margin: 20px 10px 20px 0px;
 }
-.card>.left{
+.left{
     width: 254px;
     background-color: #DCD7C9;
     padding: 20px;
     border-radius: 18px 0px 0px 18px;
 }
-.card>.left>p{
+.left>p{
     font-family: "Space Grotesk", sans-serif;
     margin: 0;
     font-size: 12px;
     font-weight: 700;
     color:#6F523A ;
 }
-.card>.left>div>p{
+.left>div>p{
     font-family: "Space Grotesk", sans-serif;
     margin: 0;
     color: #4E5B5B;
     font-size: 12px;
 }
-.card>.left>div{
+.left>div{
     display: grid;
     grid-template-columns: 12px 150px;
     align-items: center;
     gap: 4px;
 }
-.card>.left>h2{
+.left>h2{
     margin: 0;
     font-family: "Baloo 2", sans-serif;
     font-size: 30px;
 }
-.card>.right{
+.right{
     display: grid;
     grid-template-rows: 34px 12px 14px;
     width: 104px;
@@ -68,14 +68,14 @@ main>.lr{
     background-color: #D9C8B5;
     border-radius: 0px 18px 18px 0px;
 }
-.card>.right>p{
+.right>p{
     font-family: "Space Grotesk", sans-serif;
     font-size: 10px;
     color: #4E5B5B;
     margin: 0;
 
 }
-.card>.right>p>span{
+.right>p>span{
     font-family: "Space Grotesk", sans-serif;
     font-size: 12px;
     color: #2C3639;
@@ -131,4 +131,40 @@ main>.lr{
 .create-acc>p>a{
     color: #6F523A;
     font-weight: 700;
+}
+
+@media (width <= 768px) {
+  .welcome>p{
+    font-size: 10px;
+  }
+  .card{
+    visibility: hidden;
+    height: 0px;
+  }
+  .section{
+    padding: 20px;
+    width: 26%;
+  }
+  .aside{
+    padding: 20px;
+    width: 70%;
+  }
+  .list>div{
+    gap: 0;
+  }
+  .list>div>img{
+    width: 10px;
+    padding: 4px;
+  }
+  .list>div>p{
+    font-size: 10px;
+    width: 35%;
+  }
+  .greet>h1, .aside>div>h1{
+    font-size: 20px;
+  }
+  .greet>p, .aside>div>p{
+    font-size: 10px;
+  }
+
 }

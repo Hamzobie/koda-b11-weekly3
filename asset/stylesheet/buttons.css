@@ -424,3 +424,11 @@ a.dark{
 .prev-dis{
   opacity: 0.6;
 }
+
+
+/* media query */
+@media (width <= 768px) {
+  .back-home{
+    width: fit-content;
+  }
+}

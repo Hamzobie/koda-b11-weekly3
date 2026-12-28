@@ -24,3 +24,9 @@ nav>div {
 nav>div>div:first-child{
   margin-right: auto;
 }
+
+@media (width <= 768px) {
+  nav>.log-reg{
+    gap: 0;
+  }
+}
