@@ -19,6 +19,7 @@ nav>div {
   display: flex;
   flex-direction: row;
   justify-content: center;
+  align-items: center;
   margin: 0 20px;
 }
 nav>div>div:first-child{
@@ -29,4 +30,5 @@ nav>div>div:first-child{
   nav>.log-reg{
     gap: 0;
   }
+  
 }

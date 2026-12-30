@@ -9,4 +9,42 @@
 .form-addmov>div{
   display: flex;
   flex-direction: column;
+  margin-top: 10px;
+}
+.form-addmov>div>label{
+  font-weight: 500;
+  font-size: 16px;
+}
+.form-addmov>div>p{
+  font-size: 12px;
+}
+.addmov-syn>textarea{
+  background-color: #E9E5DC;
+  height: 50px;
+  border: 1px solid #2C363938;
+  border-radius: 10px;
+}
+div.addmov-intorow{
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 10px;
+}
+.addmov-intorow>div{
+  display: flex;
+  flex-direction: column;
+}
+.addmov-intorow>div>input{
+  height: 28px;
+  border: 1px solid #2C363938;
+  border-radius: 10px;
+  margin-top: 6px;
+  background-color: #E9E5DC;
+  padding: 8px 13px;
+}
+.addmov-cat{
+  display: grid;
+  grid-template-columns: repeat(16, auto);
+}
+.addmov-cat>input{
+  margin-left: 8px;
 }

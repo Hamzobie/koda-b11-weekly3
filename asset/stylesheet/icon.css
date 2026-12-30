@@ -93,3 +93,12 @@
   background-color: #A27B5C;
   border-radius: 10px;
 }
+
+@media (width <= 768px) {
+  .icon{
+    width: 16px;
+  }
+  .nav-icon p,.nav-icon span {
+    font-size: 18px;
+  }
+}
