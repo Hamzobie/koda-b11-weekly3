@@ -1,10 +1,16 @@
 .pop-up{
-  position: fixed;
+  position: absolute;
   z-index: 1;
+  background-color: #E9E5DC;
+  margin: 30px 0;
+  left: 48%;
+  transform: translate(-48%, 10%);
+  border-radius: 20px;
+  width: max-content;
+}
+.form-addmov{
   background-color: #DCD7C9;
   padding: 22px;
-  margin: 30px 20%;
-  border-radius: 20px;
 }
 .form-addmov>div{
   display: flex;
@@ -47,4 +53,75 @@ div.addmov-intorow{
 }
 .addmov-cat>input{
   margin-left: 8px;
+}
+div.addmov-checkbox{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+}
+.addmov-checkbox>input{
+  height: 16px;
+}
+.pop-up>h2{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 22px;
+}
+.form-btn{
+  padding: 22px;
+  background-color: #E9E5DC;
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  justify-content: end;
+  border-radius: 0 0 22px 22px;
+}
+.addmov-preview>img{
+  width: 26px;
+  padding: 38px 20px;
+  background-image: linear-gradient( to bottom right, #FF8A3D, #FF4D6D);
+  border-radius: 10px;
+}
+.addmov-preview{
+  font-size: 12px;
+  color: #4E5B5B;
+  padding: 12px;
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+  background-color: #E9E5DC;
+  border-radius: 16px;
+}
+.addmov-gradient>div>button{
+  height: 34px;
+  width: 34px;
+  border-radius: 10px;
+}
+.orange{
+  background-image: linear-gradient( to bottom right, #FF8A3D, #FF4D6D);
+}
+.ocean{
+  background-image: linear-gradient( to bottom right, #3E8BFF, #16C7B6);
+}
+.violet{
+  background-image: linear-gradient( to bottom right, #7C5CFC, #FF4D6D);
+}
+.peach{
+  background-image: linear-gradient( to bottom right, #FF7AA2, #FFC531);
+}
+.emerald{
+  background-image: linear-gradient( to bottom right, #23A862,#16C7B6);
+}
+.midnight{
+  background-image: linear-gradient(to bottom right, #241736,#7C5CFC);
+}
+.orange-rev{
+  background-image: linear-gradient(to bottom right,#E5484D, #FF8A3D);
+}
+.blue{
+  background-image: linear-gradient(to bottom right, #3E8BFF, #7C5CFC);
 }

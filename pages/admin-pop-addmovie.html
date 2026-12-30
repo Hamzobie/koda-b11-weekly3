@@ -13,7 +13,7 @@
   <body>
     <div class="pop-up">
       <h2><img src="../asset/img/logo.svg" alt="icon">Add movie</h2>
-      <form action="">
+      <form>
         <div class="form-addmov">
           <div>
             <label for="addmov-ttl">Title</label>
@@ -37,28 +37,64 @@
           <div>
             <label for="">Categories</label>
             <div class="addmov-cat">
-              <input type="checkbox" id="addmov-action"><label for="">Action</label>
-              <input type="checkbox" id="addmov-comedy"><label for="">Comedy</label>
-              <input type="checkbox" id="addmov-scifi"><label for="">Sci-fi</label>
-              <input type="checkbox" id="addmov-drama"><label for="">Drama</label>
-              <input type="checkbox" id="addmov-horor"><label for="">Horor</label>
-              <input type="checkbox" id="addmov-anim"><label for="">Animation</label>
-              <input type="checkbox" id="addmov-adven"><label for="">Adventure</label>
-              <input type="checkbox" id="addmov-rom"><label for="">Romance</label>
-              <input type="checkbox" id="addmov-thril"><label for="">Thriller</label>
-              <input type="checkbox" id="addmov-crime"><label for="">Crime</label>
+              <input type="checkbox" id="addmov-action"><label for="category">Action</label>
+              <input type="checkbox" id="addmov-comedy"><label for="category">Comedy</label>
+              <input type="checkbox" id="addmov-scifi"><label for="category">Sci-fi</label>
+              <input type="checkbox" id="addmov-drama"><label for="category">Drama</label>
+              <input type="checkbox" id="addmov-horor"><label for="category">Horor</label>
+              <input type="checkbox" id="addmov-anim"><label for="category">Animation</label>
+              <input type="checkbox" id="addmov-adven"><label for="category">Adventure</label>
+              <input type="checkbox" id="addmov-rom"><label for="category">Romance</label>
+              <input type="checkbox" id="addmov-thril"><label for="category">Thriller</label>
+              <input type="checkbox" id="addmov-crime"><label for="category">Crime</label>
             </div>
           </div>
           <div>
-            <label for=""></label>
+            <label for="">Poster imagge</label>
             <div>
-              <button></button>
-              <button></button>
+              <button><img src="" alt="">Image URL</button>
+              <button><img src="" alt="">Upload image</button>
             </div>
+            <p>The chosen image replaces the poster icon and gradient.</p>
+          </div>
+          <div>
+            <label for="">Poster image URL</label>
+            <input type="url">
+          </div>
+          <div>
+            <label>Poster preview</label>
+            <div class="addmov-preview">
+              <img src="../asset/img/logo-light.svg" alt="icon">
+              <p>Icon "film" on the selected gradient</p>
+            </div>
+          </div>
+          <div>
+            <label>Poster icon</label>
+            <div class="addmov-icon">
+              
+            </div>
+          </div>
+          <div class="addmov-gradient">
+            <label>Poster gradient</label>
+            <div>
+              <button class="orange"></button>
+              <button class="ocean"></button>
+              <button class="violet"></button>
+              <button class="peach"></button>
+              <button class="emerald"></button>
+              <button class="midnight"></button>
+              <button class="orange-rev"></button>
+              <button class="blue"></button>
+            </div>
+          </div>
+          <div class="addmov-checkbox">
+            <input type="checkbox">
+            <label for="addmov-showing">Show on Now Showing (visible to customers) </label>
           </div>
         </div>
         <div class="form-btn">
-
+          <button class="btn-cream">Cancel</button>
+          <button class="btn-brown"><img src="../asset/img/save-dark.svg" alt="icon">Add movie</button>
         </div>
       </form>
     </div>

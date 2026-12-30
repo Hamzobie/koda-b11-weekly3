@@ -463,7 +463,25 @@ a.dark {
   flex-direction: row;
   align-items: center;
 }
-
+.btn-cream{
+  padding: 12px 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  border-radius: 30px;
+  border: 1px solid #2C36392E;
+  background-color: #C9C2B3;
+}
+.btn-brown{
+  padding: 12px 20px;
+  background-color: #A27B5C;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  border-radius: 30px;
+}
 .prev-dis {
   opacity: 0.6;
 }
