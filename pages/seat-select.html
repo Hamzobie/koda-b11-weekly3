@@ -83,18 +83,19 @@
       </div>
       <div class="price-count">
         <h3><img src="../asset/img/promo-dark.svg" alt="icon">  Your Order</h3>
-        <p>No seats picked yet</p>
+        <div id="msg-seat">
+        </div>
         <div class="item-price">
-          <p>Seats (0 x Rp 40.000)</p>
-          <p>Rp 0</p>
+          <p>Seats (<span id="seat-quantity">0</span> x Rp 40.000)</p>
+          <p>Rp <span id="seat-bill">0</span></p>
         </div>
         <div class="disc-price">
           <p>Promo Discount</p>
-          <p>Rp 0</p>
+          <p>Rp <span id="seat-disc">0</span></p>
         </div>
         <div class="total-price">
           <h3>Total</h3>
-          <h3>Rp 0</h3>
+          <h3>Rp <span id="seat-total">0</span></h3>
         </div>
         <div class="code-in">
           <input type="text"><button>Apply</button>
