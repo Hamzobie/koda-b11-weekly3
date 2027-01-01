@@ -256,6 +256,7 @@ button.taken {
   font-weight: 700;
   border-radius: 100px;
   margin-top: 16px;
+  background-color: #A27B5C;
 }
 
 .price-count>button>img {
